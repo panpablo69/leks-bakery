@@ -1,0 +1,26 @@
+# Konfiguracja serwera Apache / LiteSpeed (SEOHOST) dla domeny leks.com.pl
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    # 1. Przekierowanie polityka-prywatnosci.html -> /polityka-prywatnosci/
+    RewriteRule ^polityka-prywatnosci\.html$ /polityka-prywatnosci/ [R=301,L]
+
+    # 2. Przekierowanie /polityka-prywatnosci (bez ukośnika) -> /polityka-prywatnosci/
+    RewriteRule ^polityka-prywatnosci$ /polityka-prywatnosci/ [R=301,L]
+
+    # 3. Obsługa czystych adresów URL (np. /about -> about.html, /b2b -> b2b.html, /career -> career.html)
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}\.html -f
+    RewriteRule ^([^\.]+)$ $1.html [NC,L]
+</IfModule>
+
+# Wyłączenie listowania katalogów
+Options -Indexes
+
+# Podstawowe nagłówki bezpieczeństwa
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

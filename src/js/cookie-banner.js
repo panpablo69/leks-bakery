@@ -40,7 +40,7 @@
             <div class="cookie-banner-container">
                 <div class="cookie-banner-text">
                     <p><strong>dbamy o Twoją prywatność 🍪</strong></p>
-                    <p>Używamy plików cookie oraz podobnych technologii, aby zapewnić prawidłowe działanie serwisu, analizować ruch oraz dostosowywać treści. Więcej informacji znajdziesz w naszej <a href="#" id="cookie-policy-link">Polityce Prywatności</a>.</p>
+                    <p>Używamy plików cookie oraz podobnych technologii, aby zapewnić prawidłowe działanie serwisu, analizować ruch oraz dostosowywać treści. Więcej informacji znajdziesz w naszej <a href="/polityka-prywatnosci/" target="_blank" id="cookie-policy-link">Polityce Prywatności</a>.</p>
                 </div>
                 <div class="cookie-banner-actions">
                     <button id="cookie-accept-necessary" class="btn btn-outline btn-sm">Tylko niezbędne</button>
@@ -134,14 +134,13 @@
             setTimeout(() => banner.remove(), 300);
         });
 
-        document.getElementById("cookie-policy-link").addEventListener("click", function (e) {
-            e.preventDefault();
-            const privacyBtn = document.getElementById("nav-privacy") || document.getElementById("footer-privacy-link");
-            if (privacyBtn) {
-                privacyBtn.click();
-            } else {
-                alert("Polityka prywatności Leks Sp. z o.o.: dbamy o pełne bezpieczeństwo Twoich danych osobowych zgodnie z RODO.");
-            }
-        });
+        const cookiePolicyLink = document.getElementById("cookie-policy-link");
+        if (cookiePolicyLink) {
+            cookiePolicyLink.addEventListener("click", function (e) {
+                // Bezpośrednie przejście do podstrony /polityka-prywatnosci/
+                window.open("/polityka-prywatnosci/", "_blank");
+                e.preventDefault();
+            });
+        }
     });
 })();

@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Oficjalna Polityka Prywatności i Ochrony Danych Osobowych (RODO) Leks Sp. z o.o. Poznaj zasady przetwarzania danych, cookies, Twoje prawa oraz dane kontaktowe administratora.">
+    <meta name="robots" content="index, follow">
+    <title>Polityka Prywatności i RODO - Leks Piekarnia</title>
+    
+    <!-- Google Fonts: Montserrat (Body) & Roboto (Headings) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Główne style CSS -->
+    <link rel="stylesheet" href="../css/style.css?v=46">
+    <script src="../js/cookie-banner.js"></script>
+    
+    <!-- SEO & Open Graph -->
+    <link rel="canonical" href="https://leks.com.pl/polityka-prywatnosci/">
+    <meta property="og:title" content="Polityka Prywatności i RODO - Leks Piekarnia">
+    <meta property="og:description" content="Oficjalna dokumentacja ochrony danych osobowych (RODO) i polityki plików cookies w Leks Sp. z o.o.">
+    <meta property="og:image" content="https://leks.com.pl/img/kat_chleby.webp">
+    <meta property="og:url" content="https://leks.com.pl/polityka-prywatnosci/">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Polityka Prywatności i RODO - Leks Piekarnia",
+      "description": "Zasady ochrony danych osobowych i stosowania plików cookies w Leks Sp. z o.o.",
+      "url": "https://leks.com.pl/polityka-prywatnosci/",
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Strona główna",
+            "item": "https://leks.com.pl/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Polityka Prywatności",
+            "item": "https://leks.com.pl/polityka-prywatnosci/"
+          }
+        ]
+      },
+      "publisher": {
+        "@type": "Bakery",
+        "name": "Leks Sp. z o.o.",
+        "url": "https://leks.com.pl/",
+        "logo": "https://leks.com.pl/img/leks_logo_smacznego.webp",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "ul. Emilii Plater 4",
+          "addressLocality": "Sulęcin",
+          "postalCode": "69-200",
+          "addressCountry": "PL"
+        }
+      }
+    }
+    </script>
+    
+    <style>
+        /* Stylizacja dedykowanej podstrony Polityki Prywatności */
+        main {
+            padding-top: 86px;
+        }
+
+        .privacy-hero-section {
+            background: linear-gradient(135deg, #0b1a29 0%, #162a3f 50%, #003a73 100%);
+            color: #ffffff;
+            padding: 70px 0 60px;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 2px solid var(--color-accent);
+        }
+
+        .privacy-hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 85% 20%, rgba(197, 160, 89, 0.18) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .breadcrumbs {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .breadcrumbs a {
+            color: rgba(255, 255, 255, 0.85);
+            text-decoration: none;
+            transition: var(--transition-fast);
+        }
+
+        .breadcrumbs a:hover {
+            color: var(--color-accent);
+        }
+
+        .breadcrumbs .sep {
+            opacity: 0.5;
+        }
+
+        .privacy-hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(197, 160, 89, 0.18);
+            border: 1px solid rgba(197, 160, 89, 0.4);
+            color: var(--color-accent-light);
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+
+        .privacy-hero-title {
+            font-family: var(--font-serif);
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 700;
+            line-height: 1.2;
+            color: #ffffff;
+            margin-bottom: 14px;
+        }
+
+        .privacy-hero-lead {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.85);
+            max-width: 820px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .privacy-meta-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            padding: 16px 24px;
+            border-radius: var(--radius-md);
+        }
+
+        .privacy-meta-info {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+            font-size: 0.88rem;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .privacy-meta-item strong {
+            color: #ffffff;
+        }
+
+        .privacy-action-buttons {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .btn-glass {
+            background: rgba(255, 255, 255, 0.12);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            padding: 8px 16px;
+            border-radius: var(--radius-sm);
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition-fast);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            text-decoration: none;
+        }
+
+        .btn-glass:hover {
+            background: var(--color-accent);
+            border-color: var(--color-accent);
+            color: var(--color-primary);
+            transform: translateY(-2px);
+        }
+
+        /* Sekcja Treści */
+        .privacy-page-container {
+            padding: 60px 0 100px;
+        }
+
+        .privacy-layout-grid {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        @media (max-width: 992px) {
+            .privacy-layout-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Spis Treści (Sidebar) */
+        .privacy-toc-sidebar {
+            position: sticky;
+            top: 110px;
+            background: #ffffff;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            padding: 24px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .privacy-toc-title {
+            font-family: var(--font-serif);
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin-bottom: 16px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--color-accent);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .privacy-toc-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .privacy-toc-list a {
+            font-size: 0.86rem;
+            color: var(--color-text-muted);
+            text-decoration: none;
+            display: block;
+            padding: 6px 10px;
+            border-radius: var(--radius-sm);
+            transition: var(--transition-fast);
+            line-height: 1.4;
+        }
+
+        .privacy-toc-list a:hover {
+            background: rgba(0, 58, 115, 0.05);
+            color: var(--color-primary);
+            padding-left: 14px;
+        }
+
+        /* Główny blok dokumentu */
+        .privacy-main-document {
+            background: #ffffff;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            padding: 48px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        @media (max-width: 768px) {
+            .privacy-main-document {
+                padding: 24px;
+            }
+        }
+
+        /* Karta Administratora */
+        .admin-highlight-card {
+            background: linear-gradient(135deg, rgba(0, 58, 115, 0.03) 0%, rgba(197, 160, 89, 0.08) 100%);
+            border-left: 4px solid var(--color-accent);
+            border-top: 1px solid var(--color-border);
+            border-right: 1px solid var(--color-border);
+            border-bottom: 1px solid var(--color-border);
+            border-radius: var(--radius-sm);
+            padding: 24px;
+            margin-bottom: 36px;
+        }
+
+        .admin-card-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .admin-card-icon {
+            width: 36px;
+            height: 36px;
+            background: var(--color-primary);
+            color: #ffffff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .admin-card-title {
+            font-family: var(--font-serif);
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin: 0;
+        }
+
+        .admin-card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-top: 16px;
+            font-size: 0.9rem;
+        }
+
+        .admin-detail-item {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .admin-detail-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            color: var(--color-text-muted);
+        }
+
+        .admin-detail-val {
+            font-weight: 600;
+            color: var(--color-primary);
+        }
+
+        .admin-detail-val a {
+            color: var(--color-accent);
+            text-decoration: none;
+        }
+
+        .admin-detail-val a:hover {
+            text-decoration: underline;
+        }
+
+        /* Sekcje paragrafów */
+        .legal-section {
+            margin-bottom: 44px;
+            padding-bottom: 36px;
+            border-bottom: 1px solid rgba(0, 58, 115, 0.08);
+            scroll-margin-top: 120px;
+        }
+
+        .legal-section:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .legal-section-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .par-badge {
+            background: var(--color-primary);
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 4px 10px;
+            border-radius: 4px;
+            flex-shrink: 0;
+        }
+
+        .legal-section h2 {
+            font-family: var(--font-serif);
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin: 0;
+        }
+
+        .legal-section p {
+            margin-bottom: 16px;
+            line-height: 1.7;
+            color: #2b3e51;
+            font-size: 0.96rem;
+        }
+
+        .legal-section ol,
+        .legal-section ul {
+            padding-left: 22px;
+            margin-bottom: 20px;
+        }
+
+        .legal-section li {
+            margin-bottom: 10px;
+            line-height: 1.65;
+            color: #2b3e51;
+            font-size: 0.95rem;
+        }
+
+        .legal-section li strong {
+            color: var(--color-primary);
+        }
+
+        /* Karty Praw RODO */
+        .rights-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 16px;
+            margin: 24px 0;
+        }
+
+        .right-card {
+            background: rgba(247, 239, 228, 0.4);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-sm);
+            padding: 18px;
+            transition: var(--transition-fast);
+        }
+
+        .right-card:hover {
+            transform: translateY(-3px);
+            border-color: var(--color-accent);
+            box-shadow: 0 8px 20px rgba(0, 58, 115, 0.08);
+            background: #ffffff;
+        }
+
+        .right-card-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+
+        .right-card-icon {
+            color: var(--color-accent);
+            flex-shrink: 0;
+        }
+
+        .right-card-title {
+            font-family: var(--font-serif);
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin: 0;
+        }
+
+        .right-card-desc {
+            font-size: 0.84rem;
+            color: var(--color-text-muted);
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        /* Cookie Management Cards */
+        .browser-guide-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        .browser-guide-card {
+            background: #fdfaf6;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-sm);
+            padding: 14px;
+            text-align: center;
+            text-decoration: none;
+            color: var(--color-primary);
+            font-weight: 600;
+            font-size: 0.88rem;
+            transition: var(--transition-fast);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .browser-guide-card:hover {
+            border-color: var(--color-accent);
+            background: #ffffff;
+            box-shadow: var(--shadow-sm);
+            color: var(--color-accent);
+            transform: translateY(-2px);
+        }
+
+        .browser-icon {
+            font-size: 1.5rem;
+        }
+
+        /* Baner kontaktu RODO na dole */
+        .rodo-contact-box {
+            background: linear-gradient(135deg, #003a73 0%, #00254a 100%);
+            color: #ffffff;
+            padding: 32px;
+            border-radius: var(--radius-md);
+            margin-top: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .rodo-contact-text h3 {
+            font-family: var(--font-serif);
+            font-size: 1.3rem;
+            margin-bottom: 8px;
+            color: #ffffff;
+        }
+
+        .rodo-contact-text p {
+            font-size: 0.92rem;
+            color: rgba(255, 255, 255, 0.85);
+            margin: 0;
+            max-width: 600px;
+        }
+
+        /* Styl druku (Print Stylesheet) */
+        @media print {
+            #main-header,
+            #main-footer,
+            .privacy-toc-sidebar,
+            .privacy-meta-bar .privacy-action-buttons,
+            .cookie-banner-glass,
+            #leks-cookie-banner,
+            .rodo-contact-box .btn {
+                display: none !important;
+            }
+
+            main {
+                padding-top: 0 !important;
+            }
+
+            .privacy-hero-section {
+                background: none !important;
+                color: #000000 !important;
+                padding: 20px 0 !important;
+                border-bottom: 2px solid #000000 !important;
+            }
+
+            .privacy-hero-title {
+                color: #000000 !important;
+                font-size: 24pt !important;
+            }
+
+            .privacy-hero-lead,
+            .breadcrumbs,
+            .privacy-meta-info {
+                color: #333333 !important;
+            }
+
+            .privacy-layout-grid {
+                display: block !important;
+            }
+
+            .privacy-main-document {
+                border: none !important;
+                box-shadow: none !important;
+                padding: 0 !important;
+            }
+
+            .legal-section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Szklany, animowany Header (Nawigacja) -->
+    <header id="main-header" class="header-glass header-scrolled">
+        <div class="header-container">
+            <a href="../index.html" class="logo-link" id="nav-logo" aria-label="Strona główna Leks">
+                <img src="../img/leks_logo_smacznego.webp" alt="Leks Logo" width="160" height="48" loading="eager" fetchpriority="high">
+            </a>
+            
+            <nav id="main-nav" class="nav-menu">
+                <ul>
+                    <li><a href="../index.html#hero" class="nav-link" id="link-home" data-i18n="nav.start">Start</a></li>
+                    <li><a href="../about.html" class="nav-link" id="link-about" data-i18n="nav.about">O nas</a></li>
+                    <li><a href="../index.html#produkty" class="nav-link" id="link-products" data-i18n="nav.products">Produkty</a></li>
+                    <li><a href="../career.html" class="nav-link" id="link-career" data-i18n="nav.career">Kariera</a></li>
+                    <li><a href="../b2b.html" class="nav-link" id="link-b2b" data-i18n="nav.b2b">Współpraca B2B</a></li>
+                    <li><a href="../index.html#contact" class="nav-link" id="link-contact" data-i18n="nav.contact">Kontakt</a></li>
+                    <li class="lang-dropdown-wrapper" id="lang-dropdown">
+                        <div class="lang-dropdown-trigger" id="lang-trigger">
+                            <span class="lang-flag-current" id="active-lang-flag"></span>
+                            <span class="lang-code-current" id="active-lang-code">PL</span>
+                            <svg class="lang-chevron" viewBox="0 0 24 24" width="12" height="12">
+                                <path d="M7 10l5 5 5-5H7z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <ul class="lang-dropdown-menu">
+                            <li class="lang-option" data-lang="pl">
+                                <span class="lang-flag">
+                                    <svg class="flag-svg" viewBox="0 0 16 12" width="16" height="12"><rect width="16" height="6" fill="#fff"/><rect y="6" width="16" height="6" fill="#dc143c"/></svg>
+                                </span>
+                                <span class="lang-text">Polski (PL)</span>
+                            </li>
+                            <li class="lang-option" data-lang="en">
+                                <span class="lang-flag">
+                                    <svg class="flag-svg" viewBox="0 0 16 12" width="16" height="12"><rect width="16" height="12" fill="#00247d"/><path d="M0 0 L16 12 M0 12 L16 0" stroke="#fff" stroke-width="2"/><path d="M0 0 L16 12 M0 12 L16 0" stroke="#cf142b" stroke-width="1.2"/><path d="M8 0 L8 12 M0 6 L16 6" stroke="#fff" stroke-width="3"/><path d="M8 0 L8 12 M0 6 L16 6" stroke="#cf142b" stroke-width="1.8"/></svg>
+                                </span>
+                                <span class="lang-text">English (EN)</span>
+                            </li>
+                            <li class="lang-option" data-lang="de">
+                                <span class="lang-flag">
+                                    <svg class="flag-svg" viewBox="0 0 16 12" width="16" height="12"><rect width="16" height="4" fill="#000"/><rect y="4" width="16" height="4" fill="#dd0000"/><rect y="8" width="16" height="4" fill="#ffce00"/></svg>
+                                </span>
+                                <span class="lang-text">Deutsch (DE)</span>
+                            </li>
+                            <li class="lang-option" data-lang="es">
+                                <span class="lang-flag">
+                                    <svg class="flag-svg" viewBox="0 0 16 12" width="16" height="12"><rect width="16" height="3" fill="#c60b1e"/><rect y="3" width="16" height="6" fill="#ffc400"/><rect y="9" width="16" height="3" fill="#c60b1e"/></svg>
+                                </span>
+                                <span class="lang-text">Español (ES)</span>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            
+            <button id="menu-toggle" class="hamburger" aria-label="Otwórz menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero podstrony Polityki Prywatności -->
+        <section class="privacy-hero-section">
+            <div class="container">
+                <nav class="breadcrumbs" aria-label="Ścieżka nawigacyjna">
+                    <a href="../index.html" data-i18n="nav.start">Start</a>
+                    <span class="sep">/</span>
+                    <span data-i18n="privacy.title">Polityka Prywatności</span>
+                </nav>
+                
+                <span class="privacy-hero-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                    <span data-i18n="privacy.badge">Dokumentacja RODO & Bezpieczeństwo Danych</span>
+                </span>
+                
+                <h1 class="privacy-hero-title" data-i18n="privacy.title">Polityka Prywatności i Plików Cookies</h1>
+                <p class="privacy-hero-lead">W trosce o bezpieczeństwo danych osobowych przedstawiamy obowiązujące w Leks Sp. z o.o. zasady ochrony danych, przejrzystości procesów ich przetwarzania oraz przysługujące Ci prawa zgodnie z Rozporządzeniem RODO.</p>
+                
+                <div class="privacy-meta-bar">
+                    <div class="privacy-meta-info">
+                        <div class="privacy-meta-item">
+                            <span>Status:</span> <strong>Obowiązująca</strong>
+                        </div>
+                        <div class="privacy-meta-item">
+                            <span>Aktualizacja:</span> <strong>14 lutego 2020 r. (wersja 2.1)</strong>
+                        </div>
+                        <div class="privacy-meta-item">
+                            <span>Administrator:</span> <strong>Leks Sp. z o.o.</strong>
+                        </div>
+                    </div>
+                    <div class="privacy-action-buttons">
+                        <button onclick="window.print()" class="btn-glass" title="Wydrukuj dokument lub zapisz do PDF">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v8H6z"/>
+                            </svg>
+                            Drukuj / Pobierz PDF
+                        </button>
+                        <button onclick="localStorage.removeItem('leks_cookie_consent'); location.reload();" class="btn-glass" title="Otwórz ustawienia zgód cookies">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M12 8v4M12 16h.01"></path>
+                            </svg>
+                            Zmień zgody cookies
+                        </button>
+                        <a href="mailto:rodo@leks.com.pl" class="btn-glass" title="Napisz do Inspektora Ochrony Danych">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            Kontakt RODO
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Główny układ z bocznym spisem treści -->
+        <div class="privacy-page-container">
+            <div class="container">
+                <div class="privacy-layout-grid">
+                    
+                    <!-- Sidebar: Spis Treści (TOC) -->
+                    <aside class="privacy-toc-sidebar" aria-label="Spis treści">
+                        <div class="privacy-toc-title">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="8" y1="6" x2="21" y2="6"></line>
+                                <line x1="8" y1="12" x2="21" y2="12"></line>
+                                <line x1="8" y1="18" x2="21" y2="18"></line>
+                                <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                                <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                                <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                            </svg>
+                            Spis Treści
+                        </div>
+                        <ul class="privacy-toc-list">
+                            <li><a href="#paragraf-1">§ 1. Informacje ogólne</a></li>
+                            <li><a href="#paragraf-2">§ 2. Cele przetwarzania</a></li>
+                            <li><a href="#paragraf-3">§ 3. Twoje prawa (RODO)</a></li>
+                            <li><a href="#paragraf-4">§ 4. Przekazywanie danych</a></li>
+                            <li><a href="#paragraf-5">§ 5. Okres przechowywania</a></li>
+                            <li><a href="#paragraf-6">§ 6. Obowiązek podania danych</a></li>
+                            <li><a href="#paragraf-7">§ 7. Zautomatyzowane przetwarzanie</a></li>
+                            <li><a href="#paragraf-8">§ 8. Pliki cookies (ciasteczka)</a></li>
+                            <li><a href="#paragraf-9">§ 9. Zarządzanie plikami cookies</a></li>
+                            <li><a href="#paragraf-10">§ 10. Formularze kontaktowe</a></li>
+                            <li><a href="#paragraf-11">§ 11. Logi serwera i ochrona</a></li>
+                            <li><a href="#paragraf-12">§ 12. Techniki marketingowe</a></li>
+                        </ul>
+                    </aside>
+
+                    <!-- Główna Treść Dokumentu -->
+                    <article class="privacy-main-document">
+                        
+                        <!-- Wprowadzenie & Podstawa Prawna -->
+                        <div class="admin-highlight-card">
+                            <div class="admin-card-header">
+                                <div class="admin-card-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="12" cy="7" r="4"></circle>
+                                    </svg>
+                                </div>
+                                <h2 class="admin-card-title">Administrator Danych Osobowych</h2>
+                            </div>
+                            <p style="margin: 0; font-size: 0.95rem; color: #2b3e51; line-height: 1.6;">
+                                Administratorem danych osobowych zbieranych za pośrednictwem serwisu internetowego <strong>leks.com.pl</strong> jest <strong>Leks Sp. z o.o.</strong> z siedzibą w Sulęcinie.
+                            </p>
+                            
+                            <div class="admin-card-grid">
+                                <div class="admin-detail-item">
+                                    <span class="admin-detail-label">Adres siedziby</span>
+                                    <span class="admin-detail-val">ul. Emilii Plater 4, 69-200 Sulęcin</span>
+                                </div>
+                                <div class="admin-detail-item">
+                                    <span class="admin-detail-label">Rejestr KRS</span>
+                                    <span class="admin-detail-val">0000075552 (Sąd Rej. w Zielonej Górze)</span>
+                                </div>
+                                <div class="admin-detail-item">
+                                    <span class="admin-detail-label">NIP & REGON</span>
+                                    <span class="admin-detail-val">NIP: 5961000297 | REGON: 210217406</span>
+                                </div>
+                                <div class="admin-detail-item">
+                                    <span class="admin-detail-label">Kontakt w sprawach RODO</span>
+                                    <span class="admin-detail-val"><a href="mailto:rodo@leks.com.pl">rodo@leks.com.pl</a></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p style="font-size: 1rem; line-height: 1.7; color: #2b3e51; margin-bottom: 30px;">
+                            W trosce o dane osobowe, które zostały nam powierzone informujemy, że jesteśmy w pełni przygotowani do ich ochrony, uwzględniając przepisy <em>Rozporządzenia Parlamentu Europejskiego i Rady UE 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE</em> (ogólne rozporządzenie o ochronie danych, zwane dalej <strong>RODO</strong>).
+                        </p>
+
+                        <!-- § 1 Informacje ogólne -->
+                        <section id="paragraf-1" class="legal-section">
+                            <div class="legal-section-header">
+                                <span class="par-badge">§ 1</span>
+                                <h2>Informacje ogólne</h2>
+                            </div>
+                            <ol>
+                                <li>Niniejsza polityka dotyczy Serwisu www, funkcjonującego pod adresem URL: <a href="https://leks.com.pl/" target="_blank" rel="noopener"><strong>https://leks.com.pl</strong></a>.</li>
+                                <li>Operatorem serwisu oraz Administratorem danych osobowych jest <strong>Leks Sp. z o.o.</strong> z siedzibą przy ul. Emilii Plater 4, 69-200 Sulęcin, wpisana do rejestru przedsiębiorców Krajowego Rejestru Sądowego pod numerem KRS: 0000075552, NIP: 5961000297, REGON: 210217406 (zwana dalej „Administratorem” lub „Operatorem”).</li>
+                                <li><strong>Kontakt w sprawach ochrony danych osobowych:</strong><br>Wszelkie zapytania, wnioski dotyczące realizacji praw czy uwagi związane z zasadami prywatności i przetwarzaniem danych osobowych należy kierować na dedykowany adres poczty elektronicznej: <a href="mailto:rodo@leks.com.pl"><strong>rodo@leks.com.pl</strong></a> lub listownie na adres siedziby Spółki.</li>
+                                <li>Administrator dokłada szczególnej staranności w celu ochrony interesów osób, których dane dotyczą, a w szczególności zapewnia, że zbierane przez niego dane są przetwarzane zgodnie z prawem, rzetelnie i w sposób przejrzysty dla osoby, której dane dotyczą.</li>
+                            </ol>
+                        </section>
+
+                        <!-- § 2 Cele przetwarzania danych -->
+                        <section id="paragraf-2" class="legal-section">
+                            <div class="legal-section-header">
+                                <span class="par-badge">§ 2</span>
+                                <h2>Cele i podstawy przetwarzania danych w ramach serwisu</h2>
+                            </div>
+                            <ol>
+                                <li>Serwis przetwarza dane osobowe w następujących celach:
+                                    <ul>
+                                        <li><strong>Prezentacja oferty i informacji o działalności piekarni Leks</strong> – na podstawie art. 6 ust. 1 lit. f RODO (prawnie uzasadniony interes Administratora).</li>
+                                        <li><strong>Obsługa zapytań handlowych, partnerskich i zapytań B2B</strong> kierowanych przez formularze kontaktowe lub e-mail – na podstawie art. 6 ust. 1 lit. b RODO (podjęcie działań na żądanie osoby przed zawarciem umowy) oraz lit. f RODO.</li>
+                                        <li><strong>Przeprowadzenie procesów rekrutacyjnych</strong> w przypadku przesłania aplikacji CV przez dedykowany moduł kariery – na podstawie art. 6 ust. 1 lit. a RODO (zgoda kandydata) oraz art. 22¹ Kodeksu pracy.</li>
+                                        <li><strong>Zapewnienie prawidłowego działania, bezpieczeństwa i optymalizacji technicznej serwisu</strong> – na podstawie art. 6 ust. 1 lit. f RODO.</li>
+                                    </ul>
+                                </li>
+                                <li>Serwis realizuje funkcje pozyskiwania informacji o użytkownikach i ich zachowaniu w następujący sposób:
+                                    <ul>
+                                        <li>Poprzez dobrowolnie wprowadzone dane w formularzach internetowych (np. formularz kontaktowy, zapytanie ofertowe B2B, aplikacja rekrutacyjna).</li>
+                                        <li>Poprzez zapisywanie w urządzeniach końcowych plików cookies (tzw. „ciasteczka”) stosownie do udzielonych zgód.</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Wybrane metody ochrony danych stosowane przez Operatora:</strong>
+                                    <ul>
+                                        <li>Miejsca wprowadzania danych osobowych są chronione w warstwie transmisji nowoczesnym protokołem szyfrowania (certyfikat SSL/TLS). Dzięki temu dane osobowe wprowadzone na stronie zostają zaszyfrowane w komputerze użytkownika i mogą być odczytane jedynie na docelowym, zabezpieczonym serwerze.</li>
+                                        <li>Operator okresowo weryfikuje i aktualizuje procedury bezpieczeństwa oraz hasła administracyjne.</li>
+                                        <li>W celu ochrony danych Operator regularnie wykonuje szyfrowane kopie bezpieczeństwa baz danych i systemów.</li>
+                                        <li>Istotnym elementem ochrony danych jest stała aktualizacja komponentów programistycznych i bibliotek wykorzystywanych w serwisie.</li>
+                                    </ul>
+                                </li>
+                            </ol>
+                        </section>
+
+                        <!-- § 3 Prawa osoby, której dane dotyczą -->
+                        <section id="paragraf-3" class="legal-section">
+                            <div class="legal-section-header">
+                                <span class="par-badge">§ 3</span>
+                                <h2>Twoje prawa i sposób wykorzystania danych</h2>
+                            </div>
+                            <p>Zgodnie z przepisami RODO każdemu użytkownikowi, którego dane są przetwarzane, przysługuje szereg praw gwarantujących pełną kontrolę nad swoimi danymi osobowymi:</p>
+                            
+                            <div class="rights-cards-grid">
+                                <div class="right-card">
+                                    <div class="right-card-header">
+                                        <div class="right-card-icon">
+                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                                <circle cx="12" cy="12" r="3"></circle>
+                                            </svg>
+                                        </div>
+                                        <h3 class="right-card-title">Prawo dostępu</h3>
+                                    </div>
+                                    <p class="right-card-desc">Możliwość uzyskania potwierdzenia, czy przetwarzamy Twoje dane, oraz otrzymania ich kopii.</p>
+                                </div>
+
+                                <div class="right-card">
+                                    <div class="right-card-header">
+                                        <div class="right-card-icon">
+                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                                                <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                                            </svg>
+                                        </div>
+                                        <h3 class="right-card-title">Prawo do sprostowania</h3>
+                                    </div>
+                                    <p class="right-card-desc">Prawo do żądania niezwłocznego poprawienia nieprawidłowych lub uzupełnienia niekompletnych danych.</p>
+                                </div>
+
+                                <div class="right-card">
+                                    <div class="right-card-header">
+                                        <div class="right-card-icon">
+                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <polyline points="3 6 5 6 21 6"></polyline>
+                                                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                                            </svg>
+                                        </div>
+                                        <h3 class="right-card-title">Prawo do usunięcia</h3>
+                                    </div>
+                                    <p class="right-card-desc">„Prawo do bycia zapomnianym” – usunięcie danych, gdy brak podstawy do ich dalszego przetwarzania.</p>
+                                </div>
+
+                                <div class="right-card">
+                                    <div class="right-card-header">
+                                        <div class="right-card-icon">
+                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <circle cx="12" cy="12" r="10"></circle>
+                                                <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line>
+                                            </svg>
+                                        </div>
+                                        <h3 class="right-card-title">Ograniczenie przetwarzania</h3>
+                                    </div>
+                                    <p class="right-card-desc">Wstrzymanie operacji na danych poza ich bezpiecznym przechowywaniem w określonych sytuacjach.</p>
+                                </div>
+
+                                <div class="right-card">
+                                    <div class="right-card-header">
+                                        <div class="right-card-icon">
+                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <polyline points="16 3 21 3 21 8"></polyline>
+                                                <line x1="4" y1="20" x2="21" y2="3"></line>
+                                                <polyline points="21 16 21 21 16 21"></polyline>
+                                                <line x1="15" y1="15" x2="21" y2="21"></line>
+                                                <line x1="4" y1="4" x2="9" y2="9"></line>
+                                            </svg>
+                                        </div>
+                                        <h3 class="right-card-title">Przenoszenie danych</h3>
+                                    </div>
+                                    <p class="right-card-desc">Otrzymanie danych w ustrukturyzowanym formacie powszechnego użytku (np. CSV, JSON).</p>
+                                </div>
+
+                                <div class="right-card">
+                                    <div class="right-card-header">
+                                        <div class="right-card-icon">
+                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                                            </svg>
+                                        </div>
+                                        <h3 class="right-card-title">Prawo sprzeciwu</h3>
+                                    </div>
+                                    <p class="right-card-desc">Sprzeciw wobec przetwarzania opartego na prawnie uzasadnionym interesie Administratora.</p>
+                                </div>
+                            </div>
+
+                            <ol>
+                                <li>Przysługuje Ci prawo do cofnięcia zgody na przetwarzanie danych w dowolnym momencie – bez wpływu na zgodność z prawem przetwarzania, którego dokonano przed jej wycofaniem.</li>
+                                <li>Prawo sprzeciwu nie będzie mogło być wykonane w przypadku istnienia ważnych, prawnie uzasadnionych podstaw do przetwarzania, nadrzędnych wobec interesów, praw i wolności osoby, w szczególności ustalenia, dochodzenia lub obrony roszczeń.</li>
+                                <li><strong>Prawo wniesienia skargi do organu nadzorczego:</strong> Jeżeli uznasz, że przetwarzanie danych osobowych narusza przepisy RODO, przysługuje Ci prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych (PUODO), ul. Stawki 2, 00-193 Warszawa.</li>
+                            </ol>
+                        </section>
+
+                        <!-- § 4 Odbiorcy danych -->
+                        <section id="paragraf-4" class="legal-section">
+                            <div class="legal-section-header">
+                                <span class="par-badge">§ 4</span>
+                                <h2>Przekazywanie i powierzenie danych osobowych</h2>
+                            </div>
+                            <ol>
+                                <li>Dane osobowe mogą być przekazywane do podmiotów lub organów upoważnionych na podstawie bezwzględnie obowiązujących przepisów prawa.</li>
+                                <li>Dane osobowe mogą być powierzane do przetwarzania podmiotom świadczącym na rzecz Administratora usługi wsparcia technologicznego, IT i hostingowego na podstawie stosownych umów powierzenia przetwarzania danych osobowych (zgodnie z art. 28 RODO):
+                                    <ul>
+                                        <li>Dostawca hostingu i serwerów pocztowych (operator serwerowni).</li>
+                                        <li>Podmioty obsługujące infrastrukturę techniczną serwisu oraz wsparcie programistyczne.</li>
+                                    </ul>
+                                </li>
+                                <li>Dane, poza wyraźnie uzasadnionymi przypadkami (o czym użytkownik jest uprzednio informowany), <strong>nie są przekazywane do państw trzecich</strong> (poza Europejski Obszar Gospodarczy). W przypadku konieczności skorzystania z usług dostawców posiadających siedzibę poza EOG (np. Google), stosowane są standardowe klauzule umowne zatwierdzone przez Komisję Europejską oraz ramy Data Privacy Framework.</li>
+                            </ol>
+                        </section>
+
+                        <!-- § 5 Okres przetwarzania -->
+                        <section id="paragraf-5" class="legal-section">
+                            <div class="legal-section-header">
+                                <span class="par-badge">§ 5</span>
+                                <h2>Okres przechowywania danych osobowych</h2>
+                            </div>
+                            <ol>
+                                <li>Dane osobowe przetwarzane będą przez okres niezbędny do zrealizowania celu przetwarzania, dla którego zostały zebrane:
+                                    <ul>
+                                        <li>Dane z formularzy kontaktowych i korespondencji handlowej – przez czas trwania kontaktu, a po jego zakończeniu przez okres niezbędny do przedawnienia ewentualnych roszczeń (zgodnie z Kodeksem Cywilnym).</li>
+                                        <li>Dane zebrane w celach rekrutacyjnych – do zakończenia procesu rekrutacji, a w przypadku zgody na przyszłe rekrutacje nie dłużej niż przez 12 miesięcy od ich przesłania.</li>
+                                        <li>Dane analityczne i techniczne (cookies) – przez czas określony w parametrach poszczególnych plików cookies lub do momentu ich usunięcia przez użytkownika.</li>
+                                    </ul>
+                                </li>
+                                <li>Po upływie ww. okresów dane są trwale usuwane lub poddawane nieodwracalnej anonimizacji.</li>
+                            </ol>
+                        </section>
+
+                        <!-- § 6 Obowiązek podania danych -->
+                        <section id="paragraf-6" class="legal-section">
+                            <div class="legal-section-header">
+                                <span class="par-badge">§ 6</span>
+                                <h2>Obowiązek podania danych osobowych</h2>
+                            </div>
+                            <ol>
+                                <li>Podanie danych osobowych jest <strong>dobrowolne</strong>, lecz niezbędne do korzystania z wybranych funkcjonalności Serwisu – takich jak wysłanie wiadomości przez formularz kontaktowy, zgłoszenie zapytania ofertowego B2B czy złożenie aplikacji w sekcji Kariera.</li>
+                                <li>Brak podania danych wymaganych formularzem uniemożliwi udzielenie odpowiedzi na przesłane zapytanie lub wzięcie udziału w procesie rekrutacyjnym.</li>
+                            </ol>
+                        </section>
+
+                        <!-- § 7 Zautomatyzowane przetwarzanie -->
+                        <section id="paragraf-7" class="legal-section">
+                            <div class="legal-section-header">
+                                <span class="par-badge">§ 7</span>
+                                <h2>Zautomatyzowane podejmowanie decyzji i profilowanie</h2>
+                            </div>
+                            <ol>
+                                <li>W ramach Serwisu dane osobowe użytkowników nie są wykorzystywane do zautomatyzowanego podejmowania decyzji wywołujących wobec użytkownika skutki prawne w rozumieniu art. 22 RODO.</li>
+                                <li>W przypadku wyrażenia zgody na pliki cookies analityczne i marketingowe, dane statystyczne o sposobie przeglądania witryny mogą być analizowane w sposób zautomatyzowany (profilowanie analityczne) w celu optymalizacji zawartości i układu serwisu oraz badania preferencji odbiorców.</li>
+                            </ol>
+                        </section>
+
+                        <!-- § 8 Pliki cookies -->
+                        <section id="paragraf-8" class="legal-section">
+                            <div class="legal-section-header">
+                                <span class="par-badge">§ 8</span>
+                                <h2>Informacja o plikach cookies (ciasteczkach)</h2>
+                            </div>
+                            <ol>
+                                <li>Serwis korzysta z plików cookies (tzw. „ciasteczek”).</li>
+                                <li>Pliki cookies stanowią dane informatyczne, w szczególności pliki tekstowe, które przechowywane są w urządzeniu końcowym Użytkownika Serwisu i przeznaczone są do korzystania ze stron internetowych Serwisu. Cookies zazwyczaj zawierają nazwę strony internetowej, z której pochodzą, czas przechowywania ich na urządzeniu końcowym oraz unikalny numer identyfikacyjny.</li>
+                                <li>Podmiotem zamieszczającym na urządzeniu końcowym Użytkownika Serwisu pliki cookies oraz uzyskującym do nich dostęp jest operator Serwisu – Leks Sp. z o.o.</li>
+                                <li>W ramach Serwisu stosowane są dwa zasadnicze rodzaje plików cookies:
+                                    <ul>
+                                        <li><strong>Cookies sesyjne (session cookies)</strong> – pliki tymczasowe, które przechowywane są w urządzeniu końcowym Użytkownika do czasu wylogowania, opuszczenia strony internetowej lub wyłączenia oprogramowania (przeglądarki internetowej).</li>
+                                        <li><strong>Cookies stałe (persistent cookies)</strong> – przechowywane w urządzeniu końcowym Użytkownika przez czas określony w parametrach plików cookies lub do czasu ich manualnego usunięcia przez Użytkownika.</li>
+                                    </ul>
+                                </li>
+                                <li>Cele stosowania plików cookies:
+                                    <ul>
+                                        <li><strong>Pliki cookies niezbędne:</strong> gwarantują prawidłowe wyświetlanie witryny, zapamiętywanie wybranego języka oraz zapisu stanu zgody na cookies.</li>
+                                        <li><strong>Pliki cookies analityczne / statystyczne:</strong> pozwalają tworzyć anonimowe statystyki odwiedzin, które pomagają zrozumieć, w jaki sposób Użytkownicy Serwisu korzystają ze stron, co umożliwia ulepszanie ich struktury i zawartości.</li>
+                                    </ul>
+                                </li>
+                            </ol>
+                        </section>
+
+                        <!-- § 9 Zarządzanie plikami cookies -->
+                        <section id="paragraf-9" class="legal-section">
+                            <div class="legal-section-header">
+                                <span class="par-badge">§ 9</span>
+                                <h2>Zarządzanie plikami cookies – jak w praktyce wyrażać i cofać zgodę?</h2>
+                            </div>
+                            <p>Użytkownik ma pełne prawo decydowania o zakresie stosowania plików cookies na swoim urządzeniu. Zgodę można w każdej chwili zmienić lub cofnąć:</p>
+                            <ol>
+                                <li>Za pośrednictwem <strong>banera preferencji cookies</strong> na naszej stronie – klikając poniższy przycisk, możesz zresetować zapisaną decyzję:
+                                    <div style="margin: 14px 0;">
+                                        <button onclick="localStorage.removeItem('leks_cookie_consent'); location.reload();" class="btn btn-outline btn-sm" style="cursor: pointer;">
+                                            ⚙️ Zresetuj i otwórz ustawienia cookies
+                                        </button>
+                                    </div>
+                                </li>
+                                <li>Za pomocą <strong>ustawień przeglądarki internetowej</strong>. Oprogramowanie do przeglądania stron internetowych zazwyczaj domyślnie dopuszcza przechowywanie plików cookies. Użytkownicy mogą dokonać zmiany ustawień w tym zakresie – zablokować automatyczną obsługę cookies bądź żądać informacji o każdorazowym ich zamieszczeniu w urządzeniu.</li>
+                            </ol>
+                            
+                            <p>Instrukcje zarządzania i blokowania cookies w najpopularniejszych przeglądarkach:</p>
+                            <div class="browser-guide-grid">
+                                <a href="https://support.google.com/chrome/answer/95647" target="_blank" rel="noopener" class="browser-guide-card">
+                                    <span class="browser-icon">🌐</span>
+                                    <span>Google Chrome</span>
+                                </a>
+                                <a href="https://support.mozilla.org/pl/kb/wzmocniona-ochrona-przed-sledzeniem-firefox-desktop" target="_blank" rel="noopener" class="browser-guide-card">
+                                    <span class="browser-icon">🦊</span>
+                                    <span>Mozilla Firefox</span>
+                                </a>
+                                <a href="https://support.apple.com/pl-pl/guide/safari/sfri11471/mac" target="_blank" rel="noopener" class="browser-guide-card">
+                                    <span class="browser-icon">🧭</span>
+                                    <span>Apple Safari</span>
+                                </a>
+                                <a href="https://support.microsoft.com/pl-pl/microsoft-edge/usuwanie-plik%C3%B3w-cookie-w-przegl%C4%85darce-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09" target="_blank" rel="noopener" class="browser-guide-card">
+                                    <span class="browser-icon">🌊</span>
+                                    <span>Microsoft Edge</span>
+                                </a>
+                                <a href="https://help.opera.com/pl/latest/web-preferences/#cookies" target="_blank" rel="noopener" class="browser-guide-card">
+                                    <span class="browser-icon">🔴</span>
+                                    <span>Opera</span>
+                                </a>
+                            </div>
+                            <p style="font-size: 0.88rem; color: var(--color-text-muted);">
+                                <em>Uwaga: ograniczenie stosowania plików cookies może wpłynąć na niektóre funkcjonalności dostępne na stronach internetowych Serwisu.</em>
+                            </p>
+                        </section>
+
+                        <!-- § 10 Informacje w formularzach -->
+                        <section id="paragraf-10" class="legal-section">
+                            <div class="legal-section-header">
+                                <span class="par-badge">§ 10</span>
+                                <h2>Informacje w formularzach</h2>
+                            </div>
+                            <ol>
+                                <li>Serwis zbiera informacje podane dobrowolnie przez użytkownika w formularzach internetowych:
+                                    <ul>
+                                        <li><strong>Formularz ogólny / kontaktowy:</strong> imię i nazwisko, adres e-mail, numer telefonu, treść wiadomości.</li>
+                                        <li><strong>Formularz współpracy B2B:</strong> nazwa firmy / sieci handlowej, NIP, dane osoby kontaktowej, wolumen zapotrzebowania, rodzaj poszukiwanego asortymentu.</li>
+                                        <li><strong>Formularz aplikacji w sekcji Kariera:</strong> imię i nazwisko, telefon, adres e-mail, wybrane stanowisko i zakład produkcyjny, treść wiadomości oraz załącznik z życiorysem (CV).</li>
+                                    </ul>
+                                </li>
+                                <li>Serwis może zapisać ponadto informacje o parametrach połączenia (oznaczenie czasu nadesłania zapytania, publiczny adres IP) w celach zapobiegania nadużyciom, spamowi oraz atakom typu Denial of Service.</li>
+                                <li>Dane w formularzu nie są udostępniane podmiotom trzecim inaczej niż za zgodą użytkownika lub na żądanie uprawnionych organów państwowych.</li>
+                            </ol>
+                        </section>
+
+                        <!-- § 11 Logi Administratora -->
+                        <section id="paragraf-11" class="legal-section">
+                            <div class="legal-section-header">
+                                <span class="par-badge">§ 11</span>
+                                <h2>Logi Administratora i bezpieczeństwo</h2>
+                            </div>
+                            <ol>
+                                <li>Informacje o zachowaniu użytkowników w serwisie mogą podlegać logowaniu w warstwie serwerowej. Dane te są wykorzystywane wyłącznie w celu administrowania serwisem oraz w celu zapewnienia jak najbardziej sprawnej obsługi świadczonych usług hostingowych.</li>
+                                <li>Przeglądane zasoby identyfikowane są poprzez adresy URL. Ponadto zapisowi mogą podlegać:
+                                    <ul>
+                                        <li>Czas nadejścia zapytania oraz czas wysłania odpowiedzi.</li>
+                                        <li>Nazwa stacji klienta – identyfikacja realizowana przez protokół HTTP/HTTPS.</li>
+                                        <li>Informacje o błędach, jakie nastąpiły przy realizacji transakcji HTTP.</li>
+                                        <li>Adres URL strony poprzednio odwiedzanej przez użytkownika (referer link) – w przypadku gdy przejście do Serwisu nastąpiło przez odnośnik.</li>
+                                        <li>Informacje o przeglądarce użytkownika.</li>
+                                        <li>Informacje o adresie IP.</li>
+                                    </ul>
+                                </li>
+                                <li>Dane powyższe nie są kojarzone z konkretnymi osobami przeglądającymi strony i służą jedynie do celów administrowania serwerem.</li>
+                            </ol>
+                        </section>
+
+                        <!-- § 12 Istotne techniki marketingowe -->
+                        <section id="paragraf-12" class="legal-section">
+                            <div class="legal-section-header">
+                                <span class="par-badge">§ 12</span>
+                                <h2>Istotne techniki marketingowe i analityczne</h2>
+                            </div>
+                            <ol>
+                                <li>Operator stosuje analizę statystyczną ruchu na stronie poprzez <strong>Google Analytics</strong> (Google Ireland Limited). Operator nie przekazuje do operatora tej usługi danych osobowych, a jedynie zanonimizowane informacje. Usługa bazuje na wykorzystaniu ciasteczek w urządzeniu końcowym użytkownika. Użytkownik ma możliwość zablokowania zbierania tych danych za pośrednictwem narzędzia Google Analytics Opt-out.</li>
+                                <li>W przypadku prowadzenia zintegrowanych kampanii promocyjnych pieczywa (w tym produktów marki 2AB) Operator może stosować narzędzia remarketingowe Meta Pixel (Meta Platforms Ireland Limited), przy czym zbierane dane nie pozwalają Operatorowi na identyfikację tożsamości poszczególnych osób bez odrębnej zgody.</li>
+                                <li>Czcionki internetowe oraz biblioteki skryptowe używane w Serwisie są optymalizowane w sposób minimalizujący transmisję danych do zewnętrznych serwerów.</li>
+                            </ol>
+                        </section>
+
+                        <!-- Kontakt RODO Box na dole -->
+                        <div class="rodo-contact-box">
+                            <div class="rodo-contact-text">
+                                <h3>Masz pytania dotyczące przetwarzania danych?</h3>
+                                <p>Skontaktuj się z naszym zespołem do spraw ochrony danych osobowych. Odpowiemy na wszystkie Twoje pytania i pomożemy zrealizować przysługujące Ci prawa.</p>
+                            </div>
+                            <a href="mailto:rodo@leks.com.pl" class="btn btn-primary" style="white-space: nowrap;">
+                                Napisz: rodo@leks.com.pl
+                            </a>
+                        </div>
+
+                    </article>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Stopka Strony -->
+    <footer id="main-footer" class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="../index.html" class="footer-logo">
+                    <img src="../img/leks_logo_smacznego.webp" alt="Leks Logo" width="140" height="42" loading="lazy" decoding="async">
+                </a>
+                <p class="footer-tagline" data-i18n="footer.tagline">Tradycja smaku i nowoczesne wypieki od 1989 roku. Certyfikowana jakość IFS Food i BRC Global Standard.</p>
+            </div>
+            
+            <nav class="footer-nav" aria-label="Nawigacja w stopce">
+                <ul class="footer-links">
+                    <li><a href="../about.html" data-i18n="nav.about">O nas</a></li>
+                    <li><a href="../index.html#produkty" data-i18n="nav.products">Produkty</a></li>
+                    <li><a href="../career.html" data-i18n="nav.career">Kariera</a></li>
+                    <li><a href="../b2b.html" data-i18n="nav.b2b">Współpraca B2B</a></li>
+                    <li><a href="../index.html#contact" data-i18n="nav.contact">Kontakt</a></li>
+                    <li><a href="../polityka-prywatnosci/" class="privacy-link active" data-i18n="footer.privacy">RODO (Polityka prywatności)</a></li>
+                </ul>
+            </nav>
+            
+            <div class="footer-social-copyright">
+                <div class="footer-social-icons">
+                    <a href="https://www.facebook.com/LeksPiekarnia" class="social-icon" id="social-fb" aria-label="Facebook" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.8z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/company/leks-produkcja-piekarnicza-i-cukiernicza/" class="social-icon" id="social-ln" aria-label="LinkedIn" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/leks2ab/" class="social-icon" id="social-ig" aria-label="Instagram" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                            <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6m8.4 4.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="footer-bottom-bar">
+                <p class="footer-copyright" data-i18n="footer.copyright">&copy; 2026 Leks Sp. z o.o. Wszelkie prawa zastrzeżone.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Biblioteki GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    
+    <!-- Główne skrypty -->
+    <script src="../js/app.js?v=55"></script>
+</body>
+</html>

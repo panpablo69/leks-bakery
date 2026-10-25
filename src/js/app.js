@@ -12,9 +12,16 @@ if (!currentLang) {
 }
 let translations = {};
 
+function getLangFileUrl(lang) {
+    if (window.location.protocol === 'file:') {
+        return window.location.pathname.includes('polityka-prywatnosci') ? `../lang/${lang}.json?v=46` : `lang/${lang}.json?v=46`;
+    }
+    return `/lang/${lang}.json?v=46`;
+}
+
 async function loadInitialTranslations() {
     try {
-        const response = await fetch(`lang/${currentLang}.json?v=46`);
+        const response = await fetch(getLangFileUrl(currentLang));
         if (response.ok) {
             translations = await response.json();
             document.documentElement.setAttribute("lang", currentLang);
@@ -28,7 +35,7 @@ async function loadInitialTranslations() {
 
 async function loadTranslations(lang) {
     try {
-        const response = await fetch(`lang/${lang}.json?v=46`);
+        const response = await fetch(getLangFileUrl(lang));
         if (!response.ok) throw new Error(`Could not load translations for ${lang}`);
         translations = await response.json();
         currentLang = lang;
@@ -1792,7 +1799,8 @@ function initContactForms() {
 
                 // 1. Spróbuj wysłać przez natywny PHP endpoint na serwerze SEOHOST (api/contact.php)
                 try {
-                    const phpResponse = await fetch("api/contact.php", {
+                    const contactEndpoint = (window.location.protocol === 'file:') ? 'api/contact.php' : '/api/contact.php';
+                    const phpResponse = await fetch(contactEndpoint, {
                         method: "POST",
                         headers: { "Content-Type": "application/json" },
                         body: JSON.stringify(dataObj)

@@ -6,9 +6,12 @@
     { "source": "/reel-explorer", "destination": "/", "permanent": false },
     { "source": "/reel-explorer.html", "destination": "/", "permanent": false },
     { "source": "/reel-preview", "destination": "/", "permanent": false },
-    { "source": "/reel-preview.html", "destination": "/", "permanent": false }
+    { "source": "/reel-preview.html", "destination": "/", "permanent": false },
+    { "source": "/polityka-prywatnosci.html", "destination": "/polityka-prywatnosci/", "permanent": true }
   ],
   "rewrites": [
+    { "source": "/polityka-prywatnosci", "destination": "/src/polityka-prywatnosci/index.html" },
+    { "source": "/polityka-prywatnosci/", "destination": "/src/polityka-prywatnosci/index.html" },
     { "source": "/(.*)", "destination": "/src/$1" }
   ]
 }

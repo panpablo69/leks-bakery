@@ -53,7 +53,7 @@ def upload_folder(ftp, local_folder, remote_base_dir):
             
             # Text / Code files (.html, .css, .js, .json, .php, .txt, .xml) always re-upload
             ext = os.path.splitext(file)[1].lower()
-            always_upload = ext in ['.html', '.css', '.js', '.json', '.php', '.txt', '.xml']
+            always_upload = ext in ['.html', '.css', '.js', '.json', '.php', '.txt', '.xml'] or file == '.htaccess'
             
             if not always_upload:
                 remote_size = get_remote_file_size(ftp, file)

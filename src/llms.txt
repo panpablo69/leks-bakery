@@ -21,3 +21,4 @@
 - O nas: https://leks.com.pl/about
 - Kariera: https://leks.com.pl/career
 - Oferta produktów: https://leks.com.pl/category
+- Polityka prywatności: https://leks.com.pl/polityka-prywatnosci/
