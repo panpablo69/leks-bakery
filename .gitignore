@@ -24,3 +24,12 @@ Thumbs.db
 .env
 ftp_config.json
 *.env
+
+# Obsidian (notatki prywatne)
+.obsidian/
+00_Obsidian/
+
+# Marketing St Klemens: surowe materialy nie trafiaja do publicznego repo
+marketing_st_klemens/**/zdjecia_zrodlowe/
+marketing_st_klemens/**/_frames/
+marketing_st_klemens/**/spis_promocji*

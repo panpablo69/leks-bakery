@@ -1,0 +1,84 @@
+=====================================================
+ROLKA "OTWÓRZ GRUDZIEŃ" – promocja 30.11–06.12.2026
+=====================================================
+Pliki:
+- ROLKA_OTWORZ_GRUDZIEN_1080x1920.mp4          → Reels IG + Rolka FB (+ Stories), 17,6 s
+- ROLKA_OTWORZ_GRUDZIEN_OKLADKA_1080x1920.jpg  → okładka rolki (plansza końcowa z cenami)
+- render_otworz_grudzien.js                    → skrypt renderujący (uruchamiać z folderu leks-bakery)
+
+Koncept: kalendarz adwentowy. Plan: jedno okienko dziennie. Wykonanie: wszystkie naraz.
+"Spokojnie. Mamy 3 większe okienka w niższych cenach" – każde okienko otwiera się na produkt.
+
+Dźwięk: wideo ma cichą ścieżkę. W aplikacji IG/FB podłóż modny dźwięk z biblioteki,
+najlepiej coś świątecznego z dzwoneczkami, co szybko się rozpędza (lawina okienek 1,0–1,7 s),
+a po ok. 2,9 s przechodzi w spokojniejszy, ciepły motyw (moment "Spokojnie.").
+Kolejne akcenty rytmu dobrze pasują do zmian scen: 4,6 s (Bite), 7,8 s (granola),
+11,0 s (chmurka), 14,2 s (plansza). Drzwiczki otwierają się ok. 0,5–1,1 s po starcie każdej sceny
+(5,1 / 8,3 / 11,5 s) – tam najlepiej pasuje "ding" albo mocniejsze uderzenie.
+Najlepsza pora: poniedziałek 30.11, 7:00–8:30 (start promocji, pora śniadania – granola robi robotę)
+albo poniedziałek 30.11, 11:30–12:30. Nie publikuj przed niedzielą wieczorem – do 29.11 trwa
+jeszcze poprzednia promocja ("Naładuj się").
+We wtorek 1.12 rano (dzień pierwszego okienka) udostępnij rolkę jeszcze raz w relacji.
+W sobotę 5.12 lub w niedzielę 6.12 (Mikołajki, ostatni dzień promocji) ok. 9:00–10:00 – kolejna relacja.
+Okładka: w IG ustaw "okładkę z galerii" → plik OKLADKA (pierwsza klatka z kalendarzem nie pokazuje cen).
+
+
+=====================================================
+INSTAGRAM (Reels)
+=====================================================
+
+Kalendarz adwentowy. Plan: jedno okienko dziennie. Wykonanie: wszystkie naraz 🙈 Nie oceniamy. Mamy za to 3 większe okienka w niższych cenach 🎄
+
+🍩 Mini pączek Bite z nadzieniem owocowym – 1,70 zł (zamiast 2,15 zł*)
+Jedno okienko = jeden kęs. Nikt nie liczy, ile otworzysz.
+
+🥣 Deser śniadaniowy z granolą – 12,00 zł (zamiast 15,00 zł*)
+Deser na śniadanie? W grudniu wolno.
+
+🍫 Czekoladowa chmurka – 13,00 zł (zamiast 16,00 zł*)
+Czapa bitej śmietany jak broda Mikołaja. Pod nią gorąca czekolada.
+
+Które okienko otwierasz pierwsze? Napisz 1, 2 albo 3 👇
+
+📍 Park Handlowy BIG · Gorzów Wlkp.
+Promocja obowiązuje od 30 listopada do 6 grudnia 2026 lub do wyczerpania zapasów.
+*najniższa cena z ostatnich 30 dni (przed obniżką)
+.
+.
+.
+#stklemens #gorzowwielkopolski #gorzow #gorzowwlkp #parkhandlowybig #kawiarniagorzow #cukiernia #promocjatygodnia #gorzowfood #kalendarzadwentowy #grudzien #mikolajki #minipaczki #granola #goracaczekolada #slodkigrudzien
+
+
+=====================================================
+FACEBOOK
+=====================================================
+
+Kto choć raz nie zjadł całego kalendarza adwentowego pierwszego dnia, niech pierwszy rzuci czekoladką 🙈 Plan był prosty: jedno okienko dziennie. Wyszło jak zwykle. Nie oceniamy, za to od poniedziałku do Mikołajek otwieramy 3 większe okienka w niższych cenach 🎄
+
+🍩 Mini pączek Bite z nadzieniem owocowym: 1,70 zł (zamiast 2,15 zł*)
+Puszysty, różowy, z owocowym nadzieniem, na jeden kęs. Jedno okienko = jeden kęs, a nikt nie liczy, ile otworzysz.
+
+🥣 Deser śniadaniowy z granolą: 12,00 zł (zamiast 15,00 zł*)
+Owocowy mus na dnie, kremowa warstwa i chrupiąca granola na wierzchu. Deser na śniadanie? W grudniu wolno.
+
+🍫 Czekoladowa chmurka: 13,00 zł (zamiast 16,00 zł*)
+Gorąca czekolada pod czapą bitej śmietany, z piankami i sosem czekoladowym. Czapa biała jak broda Mikołaja, tylko smaczniejsza.
+
+Oznacz osobę, która swój kalendarz adwentowy kończy 1 grudnia 👇
+
+📍 St Klemens · Cukiernia & Kawiarnia
+Park Handlowy BIG, Gorzów Wielkopolski
+
+Promocja obowiązuje od 30 listopada do 6 grudnia 2026 lub do wyczerpania zapasów.
+*najniższa cena z ostatnich 30 dni (przed obniżką)
+
+#StKlemens #Gorzow #ParkHandlowyBIG #Kawiarnia #Promocja #KalendarzAdwentowy #Mikolajki #OtwórzGrudzień
+
+
+=====================================================
+STORIES (opcjonalnie, do udostępnienia rolki)
+=====================================================
+Naklejka "Ankieta": "Twój kalendarz adwentowy 1 grudnia?" → "Jedno okienko 😇" / "Pusty do kolacji 🙈"
+albo naklejka "Quiz": "Które okienko otwierasz pierwsze?" → "Bite 🍩" / "Granola 🥣" / "Chmurka 🍫"
+We wtorek 1.12: naklejka "Odliczanie" ustawiona na niedzielę 6.12 – "Do Mikołajek taniej".
+W niedzielę 6.12 (Mikołajki): naklejka "Pytanie": "Co Mikołaj powinien zostawić Ci dziś do kawy?"
