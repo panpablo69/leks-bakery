@@ -6,7 +6,7 @@ Wyniki:
   02_PLAKAT_A4_DRUK/      PDF 300 DPI ze spadami 2 mm (214x301 mm = 2528x3555 px) + podgląd JPG
   03_PLAKAT_A6_DRUK/      PDF 300 DPI ze spadami 2 mm (109x152 mm = 1287x1795 px) + podgląd JPG
 """
-import os, random, pathlib, shutil
+import os, sys, random, pathlib, shutil
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
@@ -15,8 +15,10 @@ IMG = pathlib.Path(BASE, "00_ZDJECIA_PRODUKTOW").as_uri()
 TV_DIR = os.path.join(BASE, "01_EKRAN_TV_55_POZIOM")
 A4_DIR = os.path.join(BASE, "02_PLAKAT_A4_DRUK")
 A6_DIR = os.path.join(BASE, "03_PLAKAT_A6_DRUK")
+FB_DIR = os.path.join(BASE, "04_FACEBOOK")
+IG_DIR = os.path.join(BASE, "05_INSTAGRAM")
 TMP = os.path.join(BASE, "_html")
-for d in (TV_DIR, A4_DIR, A6_DIR, TMP):
+for d in (TV_DIR, A4_DIR, A6_DIR, FB_DIR, IG_DIR, TMP):
     os.makedirs(d, exist_ok=True)
 
 TEAS = [
@@ -132,7 +134,7 @@ body {{ font-family:'Plus Jakarta Sans', sans-serif; color:{C['cream']};
 .seal .p {{ font-family:'Playfair Display', serif; font-weight:900; color:#fff; line-height:.9; letter-spacing:-.01em; }}
 .seal .z {{ font-weight:800; color:{C['gold2']}; letter-spacing:.08em; }}
 .name {{ font-family:'Playfair Display', serif; font-weight:800; color:{C['cream']}; line-height:1.05; text-align:center; }}
-.notes {{ color:{C['gold2']}; font-weight:600; text-align:center; line-height:1.35; opacity:.95; }}
+.notes {{ white-space:nowrap; color:{C['gold2']}; font-weight:600; text-align:center; line-height:1.35; opacity:.95; }}
 .pill {{ display:inline-block; border:1.5px solid rgba(217,178,95,.7); border-radius:999px; color:{C['cream']}; font-weight:800;
   letter-spacing:.12em; background:rgba(8,32,26,.55); }}
 """
@@ -210,6 +212,68 @@ def html_poster(h):
 </div></div></body></html>'''
 
 
+# ---------- social media: pion / kwadrat / stories (logiczna szerokość 1000 px) ----------
+def html_social(h, pad_top, pad_bottom, card_w, seal, hs=1.0, tagline=False, wishes=True, name_px=44, notes_px=16):
+    W = 1000
+    head_end = pad_top + int(330 * hs)
+    deco = snow(W, h, 23 + h, 110, 14, avoid=[(30, head_end - 40, 970, h - 30), (230, pad_top - 30, 770, head_end)],
+                dot_avoid=[(30, head_end - 20, 970, h - 30), (230, pad_top - 20, 770, pad_top + 150 * hs)])
+    deco += bokeh([(760, -40, 220, .35), (-60, h * .3, 180, .25), (820, h - 260, 200, .25)])
+    deco += "".join([bauble(70, 60, 30, "berry", 1), bauble(150, 130, 24, "gold", 2), bauble(225, 30, 20, "green", 3),
+                     bauble(930, 50, 30, "gold", 4), bauble(850, 120, 24, "berry", 5), bauble(775, 25, 19, "green", 6)])
+    deco += sparkle(300, 150, 22) + sparkle(690, 175, 20, .8) + star(482, 22, 36, .95)
+    cards = "".join(card_html(t, card_w, seal, name_px, notes_px, 20) for t in TEAS)
+    tag = (f'<div style="font-size:19px;font-weight:600;line-height:1.45;max-width:880px;color:#EFE3CC;margin-bottom:16px">{TAGLINE}</div>'
+           if tagline else "")
+    wish = f'<div class="script" style="font-size:{58 * hs:.0f}px;margin-top:16px">Wesołych Świąt!</div>' if wishes else ""
+    return f'''<!DOCTYPE html><html><head><meta charset="utf-8"><style>{BASE_CSS}
+.wrap {{ position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; padding:{pad_top}px 50px {pad_bottom}px; text-align:center; }}
+.cards {{ display:flex; gap:{1000 - 100 - 2 * card_w - 40 if card_w > 400 else 60}px; justify-content:center; }}
+.grow {{ flex:1; }}
+</style></head><body>{deco}
+<div class="layer"><div class="wrap">
+  <div class="logo" style="font-size:{60 * hs:.0f}px">St Klemens</div>
+  <div class="logo-sub" style="font-size:{15 * hs:.1f}px;margin-top:{11 * hs:.0f}px">CUKIERNIA &amp; KAWIARNIA</div>
+  <div class="script" style="font-size:{66 * hs:.0f}px;margin-top:{26 * hs:.0f}px">Świąteczna karta herbat</div>
+  <div class="headline" style="font-size:{80 * hs:.0f}px;margin-top:4px">Rozgrzewające herbaty</div>
+  <div class="grow" style="min-height:20px"></div>
+  <div class="cards">{cards}</div>
+  <div class="grow" style="min-height:20px"></div>
+  {tag}
+  <div class="rule" style="font-size:18px;font-weight:800;letter-spacing:.14em;width:620px">KAŻDA {PRICE} ZŁ</div>
+  {wish}
+  <div class="pill" style="font-size:13.5px;padding:10px 22px;margin-top:16px">{ADDRESS}</div>
+</div></div></body></html>'''
+
+
+# ---------- Facebook poziom 1200x630 (logiczne 1200x630) ----------
+def html_fb_wide():
+    W, H = 1200, 630
+    deco = snow(W, H, 5, 90, 10, avoid=[(450, 20, 1190, 620), (40, 120, 470, 600)],
+                dot_avoid=[(450, 20, 1190, 620), (40, 330, 470, 600)])
+    deco += bokeh([(900, -50, 180, .3), (20, 520, 150, .22)])
+    deco += "".join([bauble(60, 30, 22, "berry", 1), bauble(120, 80, 17, "gold", 2), bauble(175, 15, 15, "green", 3),
+                     bauble(400, 55, 18, "gold", 4)])
+    deco += star(300, 30, 24, .9) + sparkle(430, 150, 18)
+    cards = "".join(card_html(t, 330, 116, 31, 12.5, 12) for t in TEAS)
+    return f'''<!DOCTYPE html><html><head><meta charset="utf-8"><style>{BASE_CSS}
+.left {{ position:absolute; left:50px; top:150px; width:400px; }}
+.right {{ position:absolute; right:50px; top:0; bottom:0; display:flex; align-items:center; gap:40px; }}
+.photo {{ padding:5px; border-radius:16px; }} .photo img {{ border-radius:12px; }}
+</style></head><body>{deco}
+<div class="layer">
+  <div class="left">
+    <div class="logo" style="font-size:42px">St Klemens</div>
+    <div class="logo-sub" style="font-size:11px;margin-top:8px">CUKIERNIA &amp; KAWIARNIA</div>
+    <div class="script" style="font-size:46px;margin-top:26px">Świąteczna karta herbat</div>
+    <div class="headline" style="font-size:52px;margin-top:4px">Rozgrzewające<br>herbaty</div>
+    <div class="rule" style="font-size:14px;font-weight:800;letter-spacing:.14em;margin-top:22px;max-width:380px">KAŻDA {PRICE} ZŁ</div>
+    <div class="pill" style="font-size:9.2px;padding:8px 13px;margin-top:22px;white-space:nowrap">{ADDRESS}</div>
+  </div>
+  <div class="right">{cards}</div>
+</div></body></html>'''
+
+
 def render(page, html, name, w, h, dsf, out_png, out_jpg=None, pdf=None, final=None):
     path = os.path.join(TMP, name + ".html")
     with open(path, "w", encoding="utf-8") as f:
@@ -232,14 +296,15 @@ def render(page, html, name, w, h, dsf, out_png, out_jpg=None, pdf=None, final=N
 
 
 def main():
+    only_social = "--social" in sys.argv
     with sync_playwright() as p:
         b = p.chromium.launch()
-        for dsf, tag, size in ((2, "4K_3840x2160", (3840, 2160)), (1, "FHD_1920x1080", (1920, 1080))):
+        for dsf, tag, size in () if only_social else ((2, "4K_3840x2160", (3840, 2160)), (1, "FHD_1920x1080", (1920, 1080))):
             page = b.new_page(device_scale_factor=dsf)
             stem = os.path.join(TV_DIR, f"EKRAN_TV_55_{tag}_HERBATY_ZIMOWA_JESIENNA")
             render(page, html_tv(), "tv", 1920, 1080, dsf, stem + ".png", stem + ".jpg", final=size)
             page.close()
-        for fmt, d, px in (("A4", A4_DIR, (2528, 3555)), ("A6", A6_DIR, (1287, 1795))):
+        for fmt, d, px in () if only_social else (("A4", A4_DIR, (2528, 3555)), ("A6", A6_DIR, (1287, 1795))):
             h = round(1000 * px[1] / px[0])
             page = b.new_page(device_scale_factor=px[0] / 1000)
             stem = os.path.join(d, f"PLAKAT_{fmt}_DRUK_300DPI_ZE_SPADAMI_HERBATY_ZIMOWA_JESIENNA")
@@ -250,6 +315,29 @@ def main():
             prev.save(os.path.join(d, f"PLAKAT_{fmt}_PODGLAD_HERBATY_ZIMOWA_JESIENNA.jpg"), quality=92)
             os.remove(stem + ".png") if fmt == "A4" else None
             page.close()
+        # social media – render 2x i zmniejszenie do docelowego rozmiaru
+        socials = [
+            (IG_DIR, "INSTAGRAM_POST_PORTRET_1080x1350", (1080, 1350),
+             html_social(1250, 70, 46, 405, 146, hs=0.92, wishes=True)),
+            (IG_DIR, "INSTAGRAM_STORIES_1080x1920", (1080, 1920),
+             html_social(1778, 230, 270, 420, 150, hs=1.0, tagline=True, wishes=True)),
+            (IG_DIR, "INSTAGRAM_POST_KWADRAT_1080x1080", (1080, 1080),
+             html_social(1000, 52, 40, 330, 124, hs=0.8, wishes=False, name_px=38, notes_px=13.5)),
+        ]
+        for d, name, size, html in socials:
+            lw, lh = 1000, round(1000 * size[1] / size[0])
+            page = b.new_page(device_scale_factor=2 * size[0] / 1000)
+            stem = os.path.join(d, name + "_HERBATY_ZIMOWA_JESIENNA")
+            render(page, html, name, lw, lh, 0, stem + ".png", stem + ".jpg", final=size)
+            page.close()
+        page = b.new_page(device_scale_factor=2)
+        stem = os.path.join(FB_DIR, "FACEBOOK_POST_POZIOM_1200x630_HERBATY_ZIMOWA_JESIENNA")
+        render(page, html_fb_wide(), "fb", 1200, 630, 2, stem + ".png", stem + ".jpg", final=(1200, 630))
+        page.close()
+        # kwadrat FB = ten sam plik co IG
+        for ext in (".png", ".jpg"):
+            shutil.copyfile(os.path.join(IG_DIR, "INSTAGRAM_POST_KWADRAT_1080x1080_HERBATY_ZIMOWA_JESIENNA" + ext),
+                            os.path.join(FB_DIR, "FACEBOOK_POST_KWADRAT_1080x1080_HERBATY_ZIMOWA_JESIENNA" + ext))
         b.close()
     shutil.rmtree(TMP, ignore_errors=True)
 
