@@ -1,0 +1,76 @@
+=====================================================
+ROLKA "ZIMOWA CZY JESIENNA?" – świąteczna karta herbat (grudzień 2026)
+=====================================================
+Pliki:
+- ROLKA_HERBATY_ZIMOWA_JESIENNA_1080x1920.mp4  → Reels IG + Rolka FB (+ Stories), 17,4 s
+- ROLKA_HERBATY_OKLADKA_1080x1920.jpg          → okładka rolki (plansza końcowa: obie herbaty + 18,00 zł)
+- render_rolka_herbaty.js                      → skrypt renderujący (uruchamiać z folderu leks-bakery)
+
+Koncept: "Brrr…" – za oknem grudzień. Na rozgrzanie dwie świąteczne herbaty: zimowa czy jesienna?
+Najpierw zimowa, potem jesienna (zdjęcie, składniki wskakują po kolei, medal z ceną 18,00 zł),
+na koniec plansza z obiema i pytaniem "Napisz w komentarzu, którą wybierasz".
+Tło przez całą rolkę: butelkowa zieleń, girlanda z lampkami, złote dzwoneczki z czerwonymi kokardkami,
+bombki, gałązki świerku z jarzębiną, delikatny śnieg i złote światełka.
+
+Sceny:  0,0 s  "Brrr…" (drżący, oszroniony napis) → 1,3 s zimowa czy jesienna → 2,0 s "Którą wybierasz?"
+        3,4 s  Herbata zimowa  (składniki od 4,8 s)
+        8,0 s  Herbata jesienna (składniki od 9,4 s)
+       12,6 s  plansza końcowa: St Klemens · Świąteczna karta herbat · każda 18,00 zł · Wesołych Świąt!
+
+Dźwięk: wideo ma cichą ścieżkę. W aplikacji IG/FB podłóż świąteczny dźwięk z biblioteki,
+najlepiej spokojny z dzwoneczkami (sleigh bells / jingle bells w wersji lo-fi, akustycznej albo jazzowej).
+Dzwoneczki na górze rolki mocniej się rozkołyszą w momentach zmiany scen: 0,0 / 3,4 / 8,0 / 12,6 s,
+tam najlepiej pasuje "dzyń" albo akcent rytmu.
+
+Najlepsza pora: popołudnie w tygodniu 15:00–17:00 (pora na ciepłą herbatę po pracy / po szkole)
+albo sobota 10:00–12:00 (świąteczne zakupy w Parku Handlowym BIG).
+Okładka: w IG ustaw "okładkę z galerii" → plik OKLADKA (pierwsza klatka to sam napis "Brrr…").
+
+
+=====================================================
+INSTAGRAM (Reels)
+=====================================================
+
+Brrr… 🥶 Za oknem grudzień, a my mamy dwa sposoby, żeby się rozgrzać ☕🎄
+
+❄️ Herbata zimowa: pomarańcza z goździkami, jabłko z cynamonem, żurawina i malina. Smakuje jak święta w filiżance.
+
+🍂 Herbata jesienna: owoce leśne, truskawka, pąki róży, mięta i cytryna z goździkami. Owocowo, kwiatowo, rozgrzewająco.
+
+Każda podana z owocowym syropem i suszonymi dodatkami, każda 18,00 zł ✨
+
+Zimowa czy jesienna? Napisz w komentarzu, którą wybierasz 👇
+
+📍 Park Handlowy BIG · Gorzów Wlkp.
+.
+.
+.
+#stklemens #gorzowwielkopolski #gorzow #gorzowwlkp #parkhandlowybig #kawiarniagorzow #cukiernia #herbata #herbatazimowa #rozgrzewajacaherbata #swieta #grudzien #zimowesmaki #christmasvibes #teatime
+
+
+=====================================================
+FACEBOOK
+=====================================================
+
+Brrr… 🥶 Grudzień nie żartuje, więc przygotowaliśmy dwie herbaty, które rozgrzeją Was od środka ☕🎄
+
+❄️ Herbata zimowa – pomarańcza z goździkami, jabłko z cynamonem, żurawina i malina. Smakuje jak święta w filiżance.
+🍂 Herbata jesienna – owoce leśne, truskawka, pąki róży, mięta i cytryna z goździkami. Owocowo, kwiatowo, rozgrzewająco.
+
+Każdą podajemy z owocowym syropem i suszonymi dodatkami – doprawiasz ją po swojemu. Każda 18,00 zł.
+
+Idealne na przerwę od świątecznych zakupów 🎁
+
+Zimowa czy jesienna? Dajcie znać w komentarzu, którą wybieracie 👇
+
+📍 St Klemens · Cukiernia & Kawiarnia
+Park Handlowy BIG, Gorzów Wielkopolski
+
+#StKlemens #Gorzow #ParkHandlowyBIG #Kawiarnia #Herbata #HerbataZimowa #Swieta #Grudzien
+
+
+=====================================================
+STORIES (opcjonalnie, do udostępnienia rolki)
+=====================================================
+Naklejka "Ankieta": "Którą wybierasz?" → "Zimowa ❄️" / "Jesienna 🍂"
+albo naklejka "Suwak" z emoji 🥶 → ☕: "Jak bardzo potrzebujesz dziś rozgrzewki?"
