@@ -15,6 +15,7 @@
 - Tartaletka: wybrany wariant B – ze świeżymi malinami na wierzchu (wariant A „na stole” tylko we wzorach).
 - Plansze zbiorcze 4w1: 3 karty – oba gofry (ta sama cena 19 zł) w jednej karcie „Gofry na wytrawnie” (`gofry_duo_*.jpg`).
 - Komplet: `python scripts/build_all_promo_07_13.py --tartaletka-maliny`, wzory: `--wzory`
+- Motyw świąteczny (jak herbaty i rolki grudniowe): `scripts/xmas_theme.py` – zieleń świerku, złoto, bordowe cenówki, bombki, śnieg; dawne kremowe tło: `--klasyczny`
 
 ### Pliki
 #### 🎨 `01_WZORY_PROJEKTOW/` – wzory zaakceptowane 05.12 (tartaletka wariant B)

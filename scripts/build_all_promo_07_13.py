@@ -127,6 +127,16 @@ PATTERN_OVERLAY = """
 <div style="position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;opacity:0.035;background-image:radial-gradient(#6B3A1C 1.5px, transparent 1.5px);background-size:28px 28px;z-index:1;"></div>
 """
 
+# ŚWIĄTECZNY MOTYW (domyślnie, jak herbaty / rolki grudniowe); --klasyczny = dawne kremowe tło
+XMAS = "--klasyczny" not in _sys.argv
+if XMAS:
+    import xmas_theme
+    BG_STYLE = xmas_theme.BG
+    PATTERN_OVERLAY = ""
+    for _p in PRODUCTS + SUMMARY_PRODUCTS:
+        _p["seal_grad"] = xmas_theme.SEAL_GRAD
+        _p["ribbon_color"] = xmas_theme.C["berry"]
+
 # ==============================================================================
 # 1. INSTAGRAM PORTRAIT (1080 x 1350)
 # ==============================================================================
@@ -1902,8 +1912,12 @@ async () => {
 
 def render_item(page, html_content, output_png_path, width, height, output_jpg_path=None, pdf_path=None):
     page.set_viewport_size({"width": width, "height": height})
+    if XMAS:
+        html_content = xmas_theme.apply(html_content, width, height)
     page.set_content(html_content, wait_until="networkidle")
     page.evaluate(FONT_PRELOAD_JS)
+    if XMAS:
+        page.evaluate("""async () => { await document.fonts.load('40px "Great Vibes"', 'Świąteczne'); await document.fonts.ready; }""")
     warnings = page.evaluate(FIT_PRICE_SEALS_JS)
     if warnings:
         print(f"  UWAGA: cena wychodzi poza cenówkę w {os.path.basename(output_png_path)}: {warnings}")
@@ -2087,6 +2101,7 @@ def build_readme_markdown(products, with_summary):
 - Tartaletka: wybrany wariant B – ze świeżymi malinami na wierzchu (wariant A „na stole” tylko we wzorach).
 - Plansze zbiorcze 4w1: 3 karty – oba gofry (ta sama cena 19 zł) w jednej karcie „Gofry na wytrawnie” (`gofry_duo_*.jpg`).
 - Komplet: `python scripts/build_all_promo_07_13.py --tartaletka-maliny`, wzory: `--wzory`
+- Motyw świąteczny (jak herbaty i rolki grudniowe): `scripts/xmas_theme.py` – zieleń świerku, złoto, bordowe cenówki, bombki, śnieg; dawne kremowe tło: `--klasyczny`
 
 ### Pliki
 #### 🎨 `01_WZORY_PROJEKTOW/` – wzory zaakceptowane 05.12 (tartaletka wariant B)
