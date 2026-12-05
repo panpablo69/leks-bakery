@@ -60,6 +60,7 @@ PRODUCTS = [
         "new_price": "10,00",
         "b64": b64_smoothie,
         "b64_tall": b64_smoothie_tall,
+        "seal_left": True,   # w stories cenówka po lewej (po prawej zasłania nakrętkę butelki)
         "seal_grad": "linear-gradient(135deg, #F7B32B 0%, #EE8A0B 55%, #B95A04 100%)",
         "ribbon_color": "#5A3208",
         "badge_tag": "Owocowo"
@@ -525,7 +526,7 @@ def html_ig_stories(prod):
   }}
   .price-seal {{
     position: absolute;
-    top: 30px; right: 30px;
+    top: 30px; {"left" if prod.get("seal_left") else "right"}: 30px;
     width: 330px; height: 330px;
     border-radius: 50%;
     background: {prod['seal_grad']};
@@ -1927,9 +1928,10 @@ def render_item(page, html_content, output_png_path, width, height, output_jpg_p
 # TEKSTY / PODGLĄD / README – generowane z listy produktów
 # ==============================================================================
 SOCIAL_DESC = {
-    "01_BITE": ("🍩", "Puszyste, różowe mini pączki na jeden kęs, z owocowym nadzieniem – idealne do kawy"),
-    "02_GRANOLA": ("🥣", "Owocowy mus na dnie, kremowa warstwa i chrupiąca granola na wierzchu – śniadanie, które smakuje jak deser"),
-    "03_CHMURKA": ("🍫", "Gorąca czekolada pod puszystą chmurką bitej śmietany, z piankami i sosem czekoladowym – na zimowe dni"),
+    "01_TARTALETKA": ("🍓", "Maliny zapieczone pod złotą kruszonką i świeże maliny na wierzchu – mały deser do kawy"),
+    "02_SMOOTHIE": ("🥭", "Żółte smoothie owocowe – porcja słońca w grudniowy dzień, na miejscu albo w butelce na wynos"),
+    "03_GOFR_CAMEMBERT": ("🧀", "Wytrawny gofr z camembertem, szynką prosciutto i rukolą"),
+    "04_GOFR_MOZZARELLA": ("🍅", "Wytrawny gofr z mozzarellą, pomidorem i rukolą"),
 }
 
 
@@ -1940,9 +1942,9 @@ def price_line(p):
 
 def write_social_texts():
     items = "\n\n".join(f"{SOCIAL_DESC[p['id']][0]} {p['title'].upper()}\n{SOCIAL_DESC[p['id']][1]}\n👉 {price_line(p)}" for p in PRODUCTS)
-    fb_text = f"""🍩🍫 PROMOCJE TYGODNIA W ST KLEMENS 🍫🍩
+    fb_text = f"""🍓🥭 PROMOCJE TYGODNIA W ST KLEMENS 🧀🍅
 
-Grudzień zaczynamy na słodko! Wpadnij na kawę i wybierz coś do niej – mini pączka na jeden kęs, śniadaniowy deser z granolą albo czekoladową chmurkę ☕
+Masz już dość słodkiego? W tym tygodniu mamy coś dla obu drużyn – tartaletkę z malinami do kawy, żółte smoothie na orzeźwienie i dwa gofry na wytrawnie na lunch w trakcie świątecznych zakupów ☕
 Od poniedziałku do niedzieli (7–13.12) taniej:
 
 {items}
@@ -1954,19 +1956,19 @@ Park Handlowy BIG • Gorzów Wielkopolski
 ⏰ Promocja obowiązuje od 7 do 13 grudnia 2026 r. lub do wyczerpania zapasów.
 *najniższa cena z ostatnich 30 dni przed obniżką
 
-Owocowo, chrupiąco czy czekoladowo? Dajcie znać w komentarzu 👇🍩🥣🍫
+Drużyna słodka czy wytrawna? Dajcie znać w komentarzu 👇🍓🧀
 
-#StKlemens #GorzowWielkopolski #ParkHandlowyBIG #Cukiernia #Kawiarnia #Promocja #Gorzow #Paczki #Granola #Deser #GoracaCzekolada #SlodkiGrudzien
+#StKlemens #GorzowWielkopolski #ParkHandlowyBIG #Cukiernia #Kawiarnia #Promocja #Gorzow #Tartaletka #Maliny #Smoothie #GofryNaWytrawnie #Lunch #Grudzien
 """
     ig_lines = "\n".join(f"{SOCIAL_DESC[p['id']][0]} {p['title']} – {price_line(p)}" for p in PRODUCTS)
-    ig_text = f"""Słodki start grudnia ☕🍩
+    ig_text = f"""Słodko czy wytrawnie? W tym tygodniu nie musisz wybierać 🍓🧀
 Cały tydzień (7–13.12) w niższych cenach:
 
 {ig_lines}
 
-Mini pączek do kawy, granola na śniadanie, a na zimne popołudnie gorąca czekoladowa chmurka ✨
+Tartaletka do kawy, smoothie na witaminowy zastrzyk, a na lunch między świątecznymi zakupami – gofr na wytrawnie ✨
 
-Co zamawiasz? 🍩, 🥣 czy 🍫 👇
+Co zamawiasz? 🍓, 🥭, 🧀 czy 🍅 👇
 
 📍 St Klemens • Cukiernia & Kawiarnia
 Park Handlowy BIG • Gorzów Wielkopolski
@@ -1975,7 +1977,7 @@ Promocja obowiązuje od 7 do 13 grudnia 2026 r. lub do wyczerpania zapasów.
 .
 .
 .
-#stklemens #gorzowwielkopolski #gorzow #gorzowwlkp #parkhandlowybig #kawiarniagorzow #cukiernia #promocjatygodnia #gorzowfood #paczki #minipaczki #granola #deser #goracaczekolada #kawa #slodkigrudzien
+#stklemens #gorzowwielkopolski #gorzow #gorzowwlkp #parkhandlowybig #kawiarniagorzow #cukiernia #promocjatygodnia #gorzowfood #tartaletka #maliny #smoothie #gofry #gofrynawytrawnie #lunch #grudzien
 """
     with open(os.path.join(TEXT_DIR, "POST_FACEBOOK.txt"), "w", encoding="utf-8") as f:
         f.write(fb_text)
@@ -2071,28 +2073,32 @@ def build_readme_markdown(products, with_summary):
         if with_summary:
             files = [path for k, _, path, _ in SUMMARY_FILES if k == key] + files
         body += f"\n#### {head}\n" + "\n".join(f"- `{os.path.basename(f)}`" for f in files) + "\n"
-    status = "" if with_summary else (
-        "\n> **Status:** wyrenderowane Tost Cwaniak i Kawa Espresso. Rogaliki Marcello oraz plansze zbiorcze 4w1 "
-        "czekają na zdjęcie rogalików (komplet: `python scripts/build_all_promo_07_13.py --z-rogalem`).\n")
     md = f"""# Kampania Promocyjna St Klemens (07.12 – 13.12.2026)
 ## Cukiernia & Kawiarnia · Park Handlowy BIG · Gorzów Wielkopolski
-{status}
-### Promowane produkty
+
+### Promowane produkty (spis promocji)
 {prods}
 
 *Przypis prawny:* `Promocja obowiązuje od 7 do 13 grudnia 2026, lub do wyczerpania zapasów.` / `*najniższa cena z ostatnich 30 dni`
 
 ### Zdjęcia
-- Wszystkie trzy produkty: PRAWDZIWE zdjęcia z kawiarni (27–28.11, oryginały w `zdjecia_zrodlowe/*_ORYGINAL.jpeg`),
-  wycięte (rembg) i osadzone w spójnych scenach z Canvy (drewniany stół, słońce z lewej) z balansem bieli, światłem i cieniami
-  – `scripts/compose_30_06_prawdziwe.py`
-- Wcześniejsze wersje AI (26.11): `zdjecia_zrodlowe/backup_wersje_AI_26-11/`, skrypt `scripts/compose_30_06.py`
-- Komplet: `python scripts/build_all_promo_07_13.py`, wzory: `--wzory`
+- Wszystkie produkty: PRAWDZIWE zdjęcia z kawiarni – gofry (WhatsApp 03.12, bez obróbki), tartaletka i smoothie
+  (WhatsApp 05.12, kadr + ciepły grading) → `scripts/compose_07_13.py` (oryginały i spis w `zdjecia_zrodlowe/`, poza repozytorium).
+- Tartaletka: wybrany wariant B – ze świeżymi malinami na wierzchu (wariant A „na stole” tylko we wzorach).
+- Plansze zbiorcze 4w1: 3 karty – oba gofry (ta sama cena 19 zł) w jednej karcie „Gofry na wytrawnie” (`gofry_duo_*.jpg`).
+- Komplet: `python scripts/build_all_promo_07_13.py --tartaletka-maliny`, wzory: `--wzory`
 
 ### Pliki
+#### 🎨 `01_WZORY_PROJEKTOW/` – wzory zaakceptowane 05.12 (tartaletka wariant B)
+- `WZOR_PORTRET_1080x1350_*`, `WZOR_KWADRAT_1080x1080_ZBIORCZY_4W1`, `PODGLAD_WZOROW.jpg`
 {body}
 #### 📝 `05_TEKSTY_SOCIAL_MEDIA/`
 - `POST_FACEBOOK.txt`, `POST_INSTAGRAM.txt`
+
+#### 🎬 `06_ROLKA_INSTAGRAM/`
+- `ROLKA_GOFRY_NA_WYTRAWNIE_1080x1920.mp4` (19 s) + `ROLKA_GOFRY_OKLADKA_1080x1920.jpg`
+- `OPISY_ROLKA.txt` – koncept, momenty pod muzykę, teksty IG/FB/Stories
+- Odtworzenie: `node marketing_st_klemens/promocja_07_13_grudnia_2026/06_ROLKA_INSTAGRAM/render_rolka_gofry.js` (z folderu leks-bakery, `FFMPEG=` ścieżka do ffmpeg)
 
 ---
 Podgląd w przeglądarce: [PODGLAD_PAKIETU_PROMO.html](PODGLAD_PAKIETU_PROMO.html)
@@ -2235,7 +2241,7 @@ def main():
                     output_jpg_path=os.path.join(IG_DIR, "INSTAGRAM_STORIES_1080x1920_ZBIORCZY_4W1.jpg"))
 
         browser.close()
-    print("\nAll formats for all 3 products and 3-in-1 boards rendered successfully!")
+    print("\nAll formats for all 4 products and summary boards rendered successfully!")
 
 if __name__ == "__main__":
     main()
