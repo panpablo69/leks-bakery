@@ -12,7 +12,13 @@
 ### Zdjęcia
 - Gofry: prawdziwe zdjęcia z kawiarni (WhatsApp 03.12.2026), bez obróbki → `00_ZDJECIA_PRODUKTOW/gofr_camembert.jpg`, `gofr_mozzarella.jpg`
   (oryginały i spis w `zdjecia_zrodlowe/`, poza repozytorium).
-- Tartaletka i smoothie: brak zdjęć.
+- Tartaletka i smoothie: prawdziwe zdjęcia z kawiarni (WhatsApp 05.12.2026), kadr + ciepły grading → `scripts/compose_07_13.py`
+  (tartaletka wariant A = na drewnianym stole, wariant B = ze świeżymi malinami na wierzchu: `--tartaletka-maliny`).
+- Plansze zbiorcze: 3 karty – oba gofry (ta sama cena 19 zł) w jednej karcie „Gofry na wytrawnie” (`gofry_duo_*.jpg`).
+
+#### 🎨 `01_WZORY_PROJEKTOW/` (do akceptacji)
+- `WZOR_PORTRET_1080x1350_*` (4 produkty + tartaletka wariant B), `WZOR_KWADRAT_1080x1080_ZBIORCZY_4W1`, `PODGLAD_WZOROW.jpg`
+- `python scripts/build_all_promo_07_13.py --wzory` (komplet formatów: bez flagi – po akceptacji)
 
 ### Pliki
 
