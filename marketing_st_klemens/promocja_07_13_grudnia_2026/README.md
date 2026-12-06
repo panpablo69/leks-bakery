@@ -14,7 +14,7 @@
   (WhatsApp 05.12, kadr + ciepły grading) → `scripts/compose_07_13.py` (oryginały i spis w `zdjecia_zrodlowe/`, poza repozytorium).
 - Tartaletka: wybrany wariant C (06.12) – zdjęcie z boku na drewnianej desce, widać kruszonkę i maliny w przekroju
   (wcześniejsze ujęcia z góry: A „na stole” i B „maliny na wierzchu” tylko we wzorach).
-- Plansze zbiorcze 4w1: 3 karty – oba gofry (ta sama cena 19 zł) w jednej karcie „Gofry na wytrawnie” (`gofry_duo_*.jpg`).
+- Plansze zbiorcze 4w1: 3 karty – oba gofry (ta sama cena 19 zł) w jednej karcie „Gofry wytrawne” (`gofry_duo_*.jpg`).
 - Komplet: `python scripts/build_all_promo_07_13.py --tartaletka-bok`, wzory: `--wzory`
 - Motyw świąteczny (jak herbaty i rolki grudniowe): `scripts/xmas_theme.py` – zieleń świerku, złoto, bordowe cenówki, bombki, śnieg; dawne kremowe tło: `--klasyczny`
 
@@ -82,7 +82,7 @@
 - `POST_FACEBOOK.txt`, `POST_INSTAGRAM.txt`
 
 #### 🎬 `06_ROLKA_INSTAGRAM/`
-- `ROLKA_GOFRY_NA_WYTRAWNIE_1080x1920.mp4` (19 s) + `ROLKA_GOFRY_OKLADKA_1080x1920.jpg`
+- `ROLKA_GOFRY_WYTRAWNE_1080x1920.mp4` (19 s) + `ROLKA_GOFRY_OKLADKA_1080x1920.jpg`
 - `OPISY_ROLKA.txt` – koncept, momenty pod muzykę, teksty IG/FB/Stories
 - Odtworzenie: `node marketing_st_klemens/promocja_07_13_grudnia_2026/06_ROLKA_INSTAGRAM/render_rolka_gofry.js` (z folderu leks-bakery, `FFMPEG=` ścieżka do ffmpeg)
 

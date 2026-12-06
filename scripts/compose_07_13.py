@@ -84,7 +84,7 @@ if __name__ == "__main__":
     save("gofr_camembert", g, 0.50, 0.56, sharp=0.2)
     g = load("gofr_mozzarella_pomodoro_ORYGINAL.jpeg")
     save("gofr_mozzarella", g, 0.50, 0.56, sharp=0.2)
-    # duo gofrów do kart plansz zbiorczych (jedna karta "Gofry na wytrawnie", 2 smaki w tej samej cenie)
+    # duo gofrów do kart plansz zbiorczych (jedna karta "Gofry wytrawne", 2 smaki w tej samej cenie)
     LINE = 10
     cream = (255, 248, 240)
     a, b = (Image.open(os.path.join(OUT, f"gofr_{n}_kw.jpg")) for n in ("camembert", "mozzarella"))

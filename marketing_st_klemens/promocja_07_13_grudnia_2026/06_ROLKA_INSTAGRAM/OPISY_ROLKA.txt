@@ -1,27 +1,27 @@
 =====================================================
-ROLKA "GOFRY NA WYTRAWNIE" – promocja 07.12–13.12.2026
+ROLKA "GOFRY WYTRAWNE" – promocja 07.12–13.12.2026
 =====================================================
 Pliki:
-- ROLKA_GOFRY_NA_WYTRAWNIE_1080x1920.mp4  → Reels IG + Rolka FB (+ Stories), 19,0 s
+- ROLKA_GOFRY_WYTRAWNE_1080x1920.mp4  → Reels IG + Rolka FB (+ Stories), 19,0 s
 - ROLKA_GOFRY_OKLADKA_1080x1920.jpg       → okładka rolki (plansza końcowa z obiema cenami)
 - render_rolka_gofry.js                   → skrypt renderujący (uruchamiać z folderu leks-bakery)
 
 Koncept: "Grudzień w skrócie" – świąteczna lista smaków odhaczana po kolei:
 pierniczki ✓ makowiec ✓ sernik ✓ czekoladki z kalendarza ✓ → "Masz już dość słodkiego?"
-→ ostatnia pozycja "coś wytrawnego?" dostaje złotą gwiazdkę → "W tym tygodniu gofry na wytrawnie, taniej o 6 zł".
+→ ostatnia pozycja "coś wytrawnego?" dostaje złotą gwiazdkę → "W tym tygodniu gofry wytrawne, taniej o 6 zł".
 Potem oba gofry (zdjęcie, przekreślona stara cena, medal 19,00 zł, składniki) i plansza końcowa.
 Tło jak w rolce z herbatami: girlanda z lampkami, złote dzwoneczki, bombki, gałązki świerku, śnieg.
 
 Sceny:  0,0 s  lista smaków (ptaszki: 0,45 / 0,75 / 1,05 / 1,35 s), 1,75 s "Masz już dość słodkiego?",
                2,85 s gwiazdka przy "coś wytrawnego?"
-        3,8 s  "W tym tygodniu gofry na wytrawnie" + "TANIEJ O 6 ZŁ · 7–13.12"
+        3,8 s  "W tym tygodniu gofry wytrawne" + "TANIEJ O 6 ZŁ · 7–13.12"
         5,6 s  Gofr Camembert & Prosciutto (cena 19,00 zł od 7,2 s)
        10,0 s  Gofr Mozzarella & Pomodoro (cena 19,00 zł od 11,6 s)
        14,4 s  plansza końcowa: obie ceny, daty, "Camembert czy mozzarella? Napisz w komentarzu", przypis prawny
 
 Dźwięk: wideo ma cichą ścieżkę. W aplikacji IG/FB podłóż świąteczny dźwięk z dzwoneczkami,
 najlepiej z wyraźnym rytmem w pierwszych sekundach (cztery ptaszki na liście = cztery uderzenia)
-i zmianą/"dropem" ok. 3,8 s (gofry na wytrawnie). Dzwoneczki rozkołyszą się przy 0 / 3,8 / 5,6 / 10,0 / 14,4 s.
+i zmianą/"dropem" ok. 3,8 s (gofry wytrawne). Dzwoneczki rozkołyszą się przy 0 / 3,8 / 5,6 / 10,0 / 14,4 s.
 
 Najlepsza pora: poniedziałek 7.12, 11:00–12:30 (start promocji, pora lunchu – wytrawny gofr to danie, nie deser)
 albo sobota 12.12, 11:00–13:00 (świąteczne zakupy w Parku Handlowym BIG).
@@ -38,7 +38,7 @@ INSTAGRAM (Reels)
 =====================================================
 
 Pierniczki ✔️ Makowiec ✔️ Sernik ✔️ Czekoladki z kalendarza ✔️
-Masz już dość słodkiego? 🙈 W tym tygodniu gofry na wytrawnie, taniej o 6 zł 🎄
+Masz już dość słodkiego? 🙈 W tym tygodniu gofry wytrawne, taniej o 6 zł 🎄
 
 🧀 Gofr Camembert & Prosciutto – 19,00 zł (zamiast 25,00 zł*)
 Kremowy camembert, prosciutto, rukola, orzechy włoskie i konfitura. Kremowo, słono, z nutą słodyczy.
@@ -54,14 +54,14 @@ Promocja obowiązuje od 7 do 13 grudnia 2026 lub do wyczerpania zapasów.
 .
 .
 .
-#stklemens #gorzowwielkopolski #gorzow #gorzowwlkp #parkhandlowybig #kawiarniagorzow #gofry #gofrynawytrawnie #camembert #prosciutto #mozzarella #lunch #promocjatygodnia #grudzien #gorzowfood
+#stklemens #gorzowwielkopolski #gorzow #gorzowwlkp #parkhandlowybig #kawiarniagorzow #gofry #gofrywytrawne #camembert #prosciutto #mozzarella #lunch #promocjatygodnia #grudzien #gorzowfood
 
 
 =====================================================
 FACEBOOK
 =====================================================
 
-Grudzień w skrócie: pierniczki, makowiec, sernik, czekoladki z kalendarza… i tak w kółko 🙈 Jeśli masz już dość słodkiego, mamy coś dla Ciebie. Od poniedziałku gofry na wytrawnie, taniej o 6 zł 🎄
+Grudzień w skrócie: pierniczki, makowiec, sernik, czekoladki z kalendarza… i tak w kółko 🙈 Jeśli masz już dość słodkiego, mamy coś dla Ciebie. Od poniedziałku gofry wytrawne, taniej o 6 zł 🎄
 
 🧀 Gofr Camembert & Prosciutto: 19,00 zł (zamiast 25,00 zł*)
 Chrupiący gofr z kremowym camembertem, prosciutto, rukolą, orzechami włoskimi i konfiturą. Słono, kremowo i z nutą słodyczy.
@@ -79,7 +79,7 @@ Park Handlowy BIG, Gorzów Wielkopolski
 Promocja obowiązuje od 7 do 13 grudnia 2026 lub do wyczerpania zapasów.
 *najniższa cena z ostatnich 30 dni (przed obniżką)
 
-#StKlemens #Gorzow #ParkHandlowyBIG #Kawiarnia #Gofry #GofryNaWytrawnie #Promocja #Lunch
+#StKlemens #Gorzow #ParkHandlowyBIG #Kawiarnia #Gofry #GofryWytrawne #Promocja #Lunch
 
 
 =====================================================
@@ -87,4 +87,4 @@ STORIES (opcjonalnie, do udostępnienia rolki)
 =====================================================
 Naklejka "Ankieta": "Camembert czy mozzarella?" → "Camembert & Prosciutto 🧀" / "Mozzarella & Pomodoro 🍅"
 albo naklejka "Quiz": "Ile słodkości zjadłeś/aś już w grudniu?" → "1–5 😇" / "Nie liczę 🙈"
-Niedziela 13.12 rano (ostatni dzień promocji): naklejka "Odliczanie" – "Gofry na wytrawnie taniej tylko do dziś".
+Niedziela 13.12 rano (ostatni dzień promocji): naklejka "Odliczanie" – "Gofry wytrawne taniej tylko do dziś".

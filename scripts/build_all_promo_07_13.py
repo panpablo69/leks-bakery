@@ -79,7 +79,7 @@ PRODUCTS = [
         "b64_tall": b64_gofr_c_tall,
         "seal_grad": "linear-gradient(135deg, #C98A2B 0%, #A0611A 55%, #6E3A0C 100%)",
         "ribbon_color": "#3E2410",
-        "badge_tag": "Na Wytrawnie"
+        "badge_tag": "Wytrawne"
     },
     {
         "id": "04_GOFR_MOZZARELLA",
@@ -92,7 +92,7 @@ PRODUCTS = [
         "b64_tall": b64_gofr_m_tall,
         "seal_grad": "linear-gradient(135deg, #E8452C 0%, #C62828 55%, #8E1B12 100%)",
         "ribbon_color": "#2F4A1E",
-        "badge_tag": "Na Wytrawnie"
+        "badge_tag": "Wytrawne"
     }
 ]
 
@@ -102,15 +102,15 @@ SUMMARY_PRODUCTS = [
     PRODUCTS[1],
     {
         "id": "GOFRY",
-        "title": "Gofry na wytrawnie",
-        "title_html": "<span style=\"display:block\">Gofry na wytrawnie<span style=\"display:block;margin-top:3px;font-size:0.6em;font-weight:700;font-family:'Plus Jakarta Sans',sans-serif;color:#8C624E\">camembert lub mozzarella</span></span>",
+        "title": "Gofry wytrawne",
+        "title_html": "<span style=\"display:block\">Gofry wytrawne<span style=\"display:block;margin-top:3px;font-size:0.6em;font-weight:700;font-family:'Plus Jakarta Sans',sans-serif;color:#8C624E\">camembert lub mozzarella</span></span>",
         "old_price": "25,00",
         "new_price": "19,00",
         "b64": b64_gofry_duo,
         "b64_tall": b64_gofry_duo_tall,
         "seal_grad": PRODUCTS[2]["seal_grad"],
         "ribbon_color": PRODUCTS[2]["ribbon_color"],
-        "badge_tag": "Na Wytrawnie"
+        "badge_tag": "Wytrawne"
     },
 ]
 
@@ -1961,7 +1961,7 @@ def write_social_texts():
     items = "\n\n".join(f"{SOCIAL_DESC[p['id']][0]} {p['title'].upper()}\n{SOCIAL_DESC[p['id']][1]}\n👉 {price_line(p)}" for p in PRODUCTS)
     fb_text = f"""🍓🥭 PROMOCJE TYGODNIA W ST KLEMENS 🧀🍅
 
-Masz już dość słodkiego? W tym tygodniu mamy coś dla obu drużyn – tartaletkę z malinami do kawy, żółte smoothie na orzeźwienie i dwa gofry na wytrawnie na lunch w trakcie świątecznych zakupów ☕
+Masz już dość słodkiego? W tym tygodniu mamy coś dla obu drużyn – tartaletkę z malinami do kawy, żółte smoothie na orzeźwienie i dwa gofry wytrawne na lunch w trakcie świątecznych zakupów ☕
 Od poniedziałku do niedzieli (7–13.12) taniej:
 
 {items}
@@ -1975,7 +1975,7 @@ Park Handlowy BIG • Gorzów Wielkopolski
 
 Drużyna słodka czy wytrawna? Dajcie znać w komentarzu 👇🍓🧀
 
-#StKlemens #GorzowWielkopolski #ParkHandlowyBIG #Cukiernia #Kawiarnia #Promocja #Gorzow #Tartaletka #Maliny #Smoothie #GofryNaWytrawnie #Lunch #Grudzien
+#StKlemens #GorzowWielkopolski #ParkHandlowyBIG #Cukiernia #Kawiarnia #Promocja #Gorzow #Tartaletka #Maliny #Smoothie #GofryWytrawne #Lunch #Grudzien
 """
     ig_lines = "\n".join(f"{SOCIAL_DESC[p['id']][0]} {p['title']} – {price_line(p)}" for p in PRODUCTS)
     ig_text = f"""Słodko czy wytrawnie? W tym tygodniu nie musisz wybierać 🍓🧀
@@ -1983,7 +1983,7 @@ Cały tydzień (7–13.12) w niższych cenach:
 
 {ig_lines}
 
-Tartaletka do kawy, smoothie na witaminowy zastrzyk, a na lunch między świątecznymi zakupami – gofr na wytrawnie ✨
+Tartaletka do kawy, smoothie na witaminowy zastrzyk, a na lunch między świątecznymi zakupami – gofr wytrawny ✨
 
 Co zamawiasz? 🍓, 🥭, 🧀 czy 🍅 👇
 
@@ -1994,7 +1994,7 @@ Promocja obowiązuje od 7 do 13 grudnia 2026 r. lub do wyczerpania zapasów.
 .
 .
 .
-#stklemens #gorzowwielkopolski #gorzow #gorzowwlkp #parkhandlowybig #kawiarniagorzow #cukiernia #promocjatygodnia #gorzowfood #tartaletka #maliny #smoothie #gofry #gofrynawytrawnie #lunch #grudzien
+#stklemens #gorzowwielkopolski #gorzow #gorzowwlkp #parkhandlowybig #kawiarniagorzow #cukiernia #promocjatygodnia #gorzowfood #tartaletka #maliny #smoothie #gofry #gofrywytrawne #lunch #grudzien
 """
     with open(os.path.join(TEXT_DIR, "POST_FACEBOOK.txt"), "w", encoding="utf-8") as f:
         f.write(fb_text)
@@ -2103,7 +2103,7 @@ def build_readme_markdown(products, with_summary):
   (WhatsApp 05.12, kadr + ciepły grading) → `scripts/compose_07_13.py` (oryginały i spis w `zdjecia_zrodlowe/`, poza repozytorium).
 - Tartaletka: wybrany wariant C (06.12) – zdjęcie z boku na drewnianej desce, widać kruszonkę i maliny w przekroju
   (wcześniejsze ujęcia z góry: A „na stole” i B „maliny na wierzchu” tylko we wzorach).
-- Plansze zbiorcze 4w1: 3 karty – oba gofry (ta sama cena 19 zł) w jednej karcie „Gofry na wytrawnie” (`gofry_duo_*.jpg`).
+- Plansze zbiorcze 4w1: 3 karty – oba gofry (ta sama cena 19 zł) w jednej karcie „Gofry wytrawne” (`gofry_duo_*.jpg`).
 - Komplet: `python scripts/build_all_promo_07_13.py --tartaletka-bok`, wzory: `--wzory`
 - Motyw świąteczny (jak herbaty i rolki grudniowe): `scripts/xmas_theme.py` – zieleń świerku, złoto, bordowe cenówki, bombki, śnieg; dawne kremowe tło: `--klasyczny`
 
@@ -2115,7 +2115,7 @@ def build_readme_markdown(products, with_summary):
 - `POST_FACEBOOK.txt`, `POST_INSTAGRAM.txt`
 
 #### 🎬 `06_ROLKA_INSTAGRAM/`
-- `ROLKA_GOFRY_NA_WYTRAWNIE_1080x1920.mp4` (19 s) + `ROLKA_GOFRY_OKLADKA_1080x1920.jpg`
+- `ROLKA_GOFRY_WYTRAWNE_1080x1920.mp4` (19 s) + `ROLKA_GOFRY_OKLADKA_1080x1920.jpg`
 - `OPISY_ROLKA.txt` – koncept, momenty pod muzykę, teksty IG/FB/Stories
 - Odtworzenie: `node marketing_st_klemens/promocja_07_13_grudnia_2026/06_ROLKA_INSTAGRAM/render_rolka_gofry.js` (z folderu leks-bakery, `FFMPEG=` ścieżka do ffmpeg)
 

@@ -1,7 +1,7 @@
-// Rolka "Gofry na wytrawnie" – St Klemens, promocja 07.12–13.12.2026
+// Rolka "Gofry wytrawne" – St Klemens, promocja 07.12–13.12.2026
 // Gofr Camembert & Prosciutto i Gofr Mozzarella & Pomodoro: 19,00 zł (zamiast 25,00 zł*)
 // Koncept: "Grudzień w skrócie" – lista słodkości odhaczana po kolei → "Masz już dość słodkiego?"
-// → gofry na wytrawnie, taniej o 6 zł. Tło jak w rolce z herbatami: girlanda, dzwoneczki, bombki, świerk, śnieg.
+// → gofry wytrawne, taniej o 6 zł. Tło jak w rolce z herbatami: girlanda, dzwoneczki, bombki, świerk, śnieg.
 // Uruchom z folderu leks-bakery:
 //   node "marketing_st_klemens/promocja_07_13_grudnia_2026/06_ROLKA_INSTAGRAM/render_rolka_gofry.js" [frames_dir]
 // ONLY_PREVIEW=1 → tylko okładka + klatki podglądu do frames_dir.
@@ -235,13 +235,13 @@ const twistScene = (s, e) => `
   <div class="abs" style="left:465px;top:470px" data-in="0" data-fx="spin">${WAFFLE(150)}</div>
   <div class="abs c" style="top:690px;font-size:52px;font-weight:700" data-in="0.15" data-fx="up">W tym tygodniu</div>
   <div class="abs c serif" style="top:762px;font-size:150px;font-weight:900;line-height:1" data-in="0.3" data-fx="pop">gofry</div>
-  <div class="abs c script gold" style="top:916px;font-size:140px;line-height:1" data-in="0.5" data-fx="up">na wytrawnie</div>
+  <div class="abs c script gold" style="top:916px;font-size:140px;line-height:1" data-in="0.5" data-fx="up">wytrawne</div>
   <div class="abs c" style="top:1130px" data-in="0.85" data-fx="stamp"><span class="save" style="font-size:36px">TANIEJ O 6 ZŁ · 7–13.12</span></div>
 </section>`;
 
 const prodScene = (s, e, key, nr, name, sub) => `
 <section class="scene" data-s="${s}" data-e="${e}" data-prod="1">
-  <div class="abs c" style="top:196px" data-in="0.05" data-fx="down"><span class="pill" style="font-size:28px;padding:12px 32px 12px 26px">GOFR NA WYTRAWNIE · ${nr}/2</span></div>
+  <div class="abs c" style="top:196px" data-in="0.05" data-fx="down"><span class="pill" style="font-size:28px;padding:12px 32px 12px 26px">GOFR WYTRAWNY · ${nr}/2</span></div>
   <h2 class="abs c serif" style="top:258px;font-size:78px;font-weight:800;line-height:1.05;white-space:nowrap" data-in="0.15" data-fx="up">${name}</h2>
   <div class="abs c script gold" style="top:356px;font-size:64px;line-height:1" data-in="0.3" data-fx="up">${sub}</div>
   <div class="halo" style="left:${CARD.left - 60}px;top:${CARD.top - 60}px;width:${CARD.w + 120}px;height:${CARD.h + 120}px" data-glow="1"></div>
@@ -267,7 +267,7 @@ const endScene = (s, e) => `
 <section class="scene" data-s="${s}" data-e="${e}" data-noout="1">
   <div class="abs c serif" style="top:226px;font-size:92px;font-weight:800;letter-spacing:2px" data-in="0.05" data-fx="down">St Klemens</div>
   <div class="abs c" style="top:340px;font-size:26px;font-weight:700;letter-spacing:9px;color:var(--gold)" data-in="0.15" data-fx="fade">CUKIERNIA &amp; KAWIARNIA</div>
-  <div class="abs c script gold" style="top:392px;font-size:92px;line-height:1.1" data-in="0.3" data-fx="up">Gofry na wytrawnie</div>
+  <div class="abs c script gold" style="top:392px;font-size:92px;line-height:1.1" data-in="0.3" data-fx="up">Gofry wytrawne</div>
   ${endCol(65, 'camembert', 'Camembert &amp; Prosciutto', 0.45, 'transform:scale(1.45);transform-origin:52% 50%')}
   ${endCol(555, 'mozzarella', 'Mozzarella &amp; Pomodoro', 0.6, 'transform:scale(1.45);transform-origin:52% 52%')}
   <div class="abs c" style="top:1168px" data-in="1.0" data-fx="pop"><span class="pill" style="font-size:30px;padding:14px 38px">7–13 GRUDNIA · TANIEJ O 6 ZŁ</span></div>
@@ -398,6 +398,6 @@ renderAt(0);
     '-f', 'lavfi', '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100', '-shortest',
     '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-pix_fmt', 'yuv420p', '-profile:v', 'high',
     '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart',
-    path.join(OUT, 'ROLKA_GOFRY_NA_WYTRAWNIE_1080x1920.mp4')], { stdio: 'inherit' });
+    path.join(OUT, 'ROLKA_GOFRY_WYTRAWNE_1080x1920.mp4')], { stdio: 'inherit' });
   console.log('mp4 OK');
 })();
