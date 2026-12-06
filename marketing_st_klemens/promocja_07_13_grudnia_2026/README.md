@@ -12,13 +12,14 @@
 ### Zdjęcia
 - Wszystkie produkty: PRAWDZIWE zdjęcia z kawiarni – gofry (WhatsApp 03.12, bez obróbki), tartaletka i smoothie
   (WhatsApp 05.12, kadr + ciepły grading) → `scripts/compose_07_13.py` (oryginały i spis w `zdjecia_zrodlowe/`, poza repozytorium).
-- Tartaletka: wybrany wariant B – ze świeżymi malinami na wierzchu (wariant A „na stole” tylko we wzorach).
+- Tartaletka: wybrany wariant C (06.12) – zdjęcie z boku na drewnianej desce, widać kruszonkę i maliny w przekroju
+  (wcześniejsze ujęcia z góry: A „na stole” i B „maliny na wierzchu” tylko we wzorach).
 - Plansze zbiorcze 4w1: 3 karty – oba gofry (ta sama cena 19 zł) w jednej karcie „Gofry na wytrawnie” (`gofry_duo_*.jpg`).
-- Komplet: `python scripts/build_all_promo_07_13.py --tartaletka-maliny`, wzory: `--wzory`
+- Komplet: `python scripts/build_all_promo_07_13.py --tartaletka-bok`, wzory: `--wzory`
 - Motyw świąteczny (jak herbaty i rolki grudniowe): `scripts/xmas_theme.py` – zieleń świerku, złoto, bordowe cenówki, bombki, śnieg; dawne kremowe tło: `--klasyczny`
 
 ### Pliki
-#### 🎨 `01_WZORY_PROJEKTOW/` – wzory zaakceptowane 05.12 (tartaletka wariant B)
+#### 🎨 `01_WZORY_PROJEKTOW/` – wzory zaakceptowane 05.12 (tartaletka wariant B, 06.12 zamiana na wariant C – z boku)
 - `WZOR_PORTRET_1080x1350_*`, `WZOR_KWADRAT_1080x1080_ZBIORCZY_4W1`, `PODGLAD_WZOROW.jpg`
 
 #### 📺 `01_EKRAN_TV_55_POZIOM/` (FHD + 4K, PNG i JPG)

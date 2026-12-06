@@ -22,8 +22,11 @@ def img_to_b64(path):
 
 PHOTO_DIR = os.path.join(BASE_DIR, "00_ZDJECIA_PRODUKTOW")
 import sys as _sys
-# TARTALETKA: domyślnie ujęcie na drewnianym stole (A); --tartaletka-maliny = ujęcie ze świeżymi malinami na wierzchu (B)
-_TART = "tartaletka_maliny" if "--tartaletka-maliny" in _sys.argv else "tartaletka"
+# TARTALETKA: domyślnie ujęcie na drewnianym stole (A); --tartaletka-maliny = ujęcie ze świeżymi malinami na wierzchu (B);
+# --tartaletka-bok = ujęcie z boku na drewnianej desce (C, wybrane 06.12 – kruszonka i maliny w przekroju)
+_TART = ("tartaletka_bok" if "--tartaletka-bok" in _sys.argv
+         else "tartaletka_maliny" if "--tartaletka-maliny" in _sys.argv else "tartaletka")
+_TART_WZOR = {"tartaletka_maliny": "wariantB_MALINY", "tartaletka_bok": "wariantC_BOK"}
 
 
 def _ph(name):
@@ -1942,7 +1945,7 @@ def render_item(page, html_content, output_png_path, width, height, output_jpg_p
 # TEKSTY / PODGLĄD / README – generowane z listy produktów
 # ==============================================================================
 SOCIAL_DESC = {
-    "01_TARTALETKA": ("🍓", "Maliny zapieczone pod złotą kruszonką i świeże maliny na wierzchu – mały deser do kawy"),
+    "01_TARTALETKA": ("🍓", "Maliny zapieczone pod złotą, chrupiącą kruszonką na maślanym, kruchym spodzie – mały deser do kawy"),
     "02_SMOOTHIE": ("🥭", "Żółte smoothie owocowe – porcja słońca w grudniowy dzień, na miejscu albo w butelce na wynos"),
     "03_GOFR_CAMEMBERT": ("🧀", "Wytrawny gofr z camembertem, szynką prosciutto i rukolą"),
     "04_GOFR_MOZZARELLA": ("🍅", "Wytrawny gofr z mozzarellą, pomidorem i rukolą"),
@@ -2098,13 +2101,14 @@ def build_readme_markdown(products, with_summary):
 ### Zdjęcia
 - Wszystkie produkty: PRAWDZIWE zdjęcia z kawiarni – gofry (WhatsApp 03.12, bez obróbki), tartaletka i smoothie
   (WhatsApp 05.12, kadr + ciepły grading) → `scripts/compose_07_13.py` (oryginały i spis w `zdjecia_zrodlowe/`, poza repozytorium).
-- Tartaletka: wybrany wariant B – ze świeżymi malinami na wierzchu (wariant A „na stole” tylko we wzorach).
+- Tartaletka: wybrany wariant C (06.12) – zdjęcie z boku na drewnianej desce, widać kruszonkę i maliny w przekroju
+  (wcześniejsze ujęcia z góry: A „na stole” i B „maliny na wierzchu” tylko we wzorach).
 - Plansze zbiorcze 4w1: 3 karty – oba gofry (ta sama cena 19 zł) w jednej karcie „Gofry na wytrawnie” (`gofry_duo_*.jpg`).
-- Komplet: `python scripts/build_all_promo_07_13.py --tartaletka-maliny`, wzory: `--wzory`
+- Komplet: `python scripts/build_all_promo_07_13.py --tartaletka-bok`, wzory: `--wzory`
 - Motyw świąteczny (jak herbaty i rolki grudniowe): `scripts/xmas_theme.py` – zieleń świerku, złoto, bordowe cenówki, bombki, śnieg; dawne kremowe tło: `--klasyczny`
 
 ### Pliki
-#### 🎨 `01_WZORY_PROJEKTOW/` – wzory zaakceptowane 05.12 (tartaletka wariant B)
+#### 🎨 `01_WZORY_PROJEKTOW/` – wzory zaakceptowane 05.12 (tartaletka wariant B, 06.12 zamiana na wariant C – z boku)
 - `WZOR_PORTRET_1080x1350_*`, `WZOR_KWADRAT_1080x1080_ZBIORCZY_4W1`, `PODGLAD_WZOROW.jpg`
 {body}
 #### 📝 `05_TEKSTY_SOCIAL_MEDIA/`
@@ -2134,11 +2138,11 @@ def render_wzory():
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         page = browser.new_page(device_scale_factor=1)
-        if _TART == "tartaletka_maliny":   # wariant B: tartaletka ze świeżymi malinami na wierzchu
+        if _TART in _TART_WZOR:   # wariant B (maliny na wierzchu) / C (z boku): tylko portret tartaletki
             prod = PRODUCTS[0]
-            render_item(page, html_ig_portrait(prod),
-                        os.path.join(WZORY_DIR, "WZOR_PORTRET_1080x1350_01_TARTALETKA_wariantB_MALINY.png"), 1080, 1350,
-                        output_jpg_path=os.path.join(WZORY_DIR, "WZOR_PORTRET_1080x1350_01_TARTALETKA_wariantB_MALINY.jpg"))
+            stem = f"WZOR_PORTRET_1080x1350_01_TARTALETKA_{_TART_WZOR[_TART]}"
+            render_item(page, html_ig_portrait(prod), os.path.join(WZORY_DIR, stem + ".png"), 1080, 1350,
+                        output_jpg_path=os.path.join(WZORY_DIR, stem + ".jpg"))
             browser.close()
             return
         for prod in PRODUCTS:
