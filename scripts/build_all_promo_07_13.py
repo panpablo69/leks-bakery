@@ -2118,6 +2118,9 @@ def build_readme_markdown(products, with_summary):
 - `ROLKA_GOFRY_WYTRAWNE_1080x1920.mp4` (19 s) + `ROLKA_GOFRY_OKLADKA_1080x1920.jpg`
 - `OPISY_ROLKA.txt` – koncept, momenty pod muzykę, teksty IG/FB/Stories
 - Odtworzenie: `node marketing_st_klemens/promocja_07_13_grudnia_2026/06_ROLKA_INSTAGRAM/render_rolka_gofry.js` (z folderu leks-bakery, `FFMPEG=` ścieżka do ffmpeg)
+- `ROLKA_TYPY_1080x1920.mp4` (21,5 s) + `ROLKA_TYPY_OKLADKA_1080x1920.jpg` – rolka na środę 9.12: „Jak kupujesz prezenty? 4 typy” = 4 produkty z cenami
+- `OPISY_ROLKA_TYPY.txt` – koncept, oś czasu, muzyka, opisy IG/FB, Stories i pora publikacji (9.12)
+- Odtworzenie: `node marketing_st_klemens/promocja_07_13_grudnia_2026/06_ROLKA_INSTAGRAM/render_rolka_typy.js` (z folderu leks-bakery, `FFMPEG=` ścieżka do ffmpeg)
 
 ---
 Podgląd w przeglądarce: [PODGLAD_PAKIETU_PROMO.html](PODGLAD_PAKIETU_PROMO.html)

@@ -1,0 +1,132 @@
+=====================================================
+ROLKA "JAK KUPUJESZ PREZENTY? 4 TYPY" – promocja 07.12–13.12.2026
+Publikacja: ŚRODA 9.12.2026
+=====================================================
+Pliki:
+- ROLKA_TYPY_1080x1920.mp4           → Reels IG + Rolka FB (+ Stories), 21,5 s
+- ROLKA_TYPY_OKLADKA_1080x1920.jpg   → okładka rolki (plansza końcowa: 4 typy = 4 produkty z cenami)
+- render_rolka_typy.js               → skrypt renderujący (uruchamiać z folderu leks-bakery)
+
+Koncept: środa, 9 grudnia – "Do Wigilii zostało 15 dni. Jak kupujesz prezenty? Znajdź swój typ".
+Cztery typy kupujących prezenty, każdy na bileciku prezentowym zawieszonym na girlandzie, a St Klemens
+odpowiada każdemu innym produktem z promocji: „Mam wszystko od listopada” → nagroda (tartaletka),
+„Biegam od sklepu do sklepu” → "Zwolnij na jeden łyk" (smoothie), „Najpierw jem, potem kupuję” → gofr
+Camembert & Prosciutto, „Kupię 23 grudnia” → "To masz jeszcze czas na gofra" (Mozzarella & Pomodoro).
+Na końcu wszystkie cztery produkty z cenami i wezwanie: "Który typ to Ty? Napisz 1, 2, 3 lub 4".
+Tło jak w całej świątecznej kampanii: girlanda z lampkami, złote dzwoneczki, bombki, gałązki świerku, śnieg.
+
+Sceny:  0,0 s  "ŚRODA · 9 GRUDNIA / Do Wigilii zostało 15 dni" (licznik przeskakuje 18→15 w pierwszych 0,4 s),
+               0,85 s "Jak kupujesz prezenty?", 1,3 s "ZNAJDŹ SWÓJ TYP", 1,5–1,9 s numerki 1 2 3 4
+        2,6 s  TYP 1 „Mam wszystko od listopada” → Tartaletka z malinami i kruszonką (cena 7,50 zł od ok. 4,1 s)
+        6,2 s  TYP 2 „Biegam od sklepu do sklepu” → Smoothie żółte (cena 10,00 zł od ok. 7,7 s)
+        9,8 s  TYP 3 „Najpierw jem, potem kupuję” → Gofr Camembert & Prosciutto (cena 19,00 zł od ok. 11,3 s)
+       13,4 s  TYP 4 „Kupię 23 grudnia” → Gofr Mozzarella & Pomodoro (cena 19,00 zł od ok. 14,9 s)
+       17,0 s  plansza końcowa: 4 produkty z cenami, "PROMOCJE TYGODNIA · 7–13 GRUDNIA",
+               "Który typ to Ty? Napisz 1, 2, 3 lub 4", adres, przypis prawny (komplet od ok. 19,0 s)
+W każdej scenie produktu: bilecik zjeżdża z girlandy (0,0 s sceny), odpowiedź St Klemens (+0,6 s),
+medal ze starą ceną (+0,95 s), przekreślenie (+1,35 s), nowa cena (+1,5 s).
+
+Dźwięk: wideo ma cichą ścieżkę – muzykę dodaj w aplikacji (Reels → ikona nutki "Audio" → wyszukaj → przesuń
+fragment tak, żeby mocne wejście wypadło ok. 2,6 s; na FB: "Dodaj audio" przy tworzeniu rolki).
+Charakter: lekki, zabawny, świąteczny utwór z dzwoneczkami i wyraźnym, równym rytmem (ok. 100 uderzeń
+na minutę – wtedy zmiana sceny co 3,6 s wypada dokładnie co 6 uderzeń), np. instrumentalna, swingująca
+wersja "Jingle Bells" / "Deck the Halls" albo aktualnie popularny świąteczny dźwięk z zakładki "Popularne".
+Momenty "dropu": 0,0–0,4 s cztery szybkie tyknięcia licznika (najlepiej na intro / odliczanie w utworze),
+2,6 s główne wejście melodii (pierwszy bilecik), kolejne akcenty 6,2 / 9,8 / 13,4 s (następne bileciki),
+17,0 s finał / refren (plansza z cenami). Dzwoneczki na girlandzie rozkołyszą się dokładnie
+przy 0 / 2,6 / 6,2 / 9,8 / 13,4 / 17,0 s.
+
+Najlepsza pora: środa 9.12, 11:30–12:30. Uzasadnienie: rolka łapie przerwę obiadową (dwa z czterech produktów
+to wytrawne gofry – danie na lunch), a zasięg rolki rośnie przez kilka godzin, więc szczyt wypadnie
+po południu i wieczorem (ok. 16:00–20:00), kiedy ludzie po pracy jadą na świąteczne zakupy do Parku
+Handlowego BIG i planują weekend. Rezerwowo: środa 17:00–18:00 (wieczorny szczyt przeglądania telefonu).
+Pierwsze 30–60 minut po publikacji odpowiadaj na komentarze ("1", "2", "3", "4") – to podbija zasięg.
+Okładka: w IG ustaw "okładkę z galerii" → plik ROLKA_TYPY_OKLADKA_1080x1920.jpg.
+
+UWAGA 1: hook ("ŚRODA · 9 GRUDNIA", "Do Wigilii zostało 15 dni") pasuje TYLKO do publikacji 9.12.2026.
+Przy innym dniu trzeba zmienić stałe DAY_LABEL i DAYS_LEFT w render_rolka_typy.js i wyrenderować ponownie
+(np. czwartek 10.12 → 14 dni).
+UWAGA 2: składniki gofrów odczytane ze zdjęć – sprawdź przed publikacją
+(Camembert & Prosciutto: camembert, prosciutto, rukola, orzechy włoskie, konfitura;
+ Mozzarella & Pomodoro: mozzarella, pomidor, rukola, krem balsamiczny, słonecznik).
+Składu smoothie nie znamy – w rolce i opisach celowo nie ma składników.
+
+
+=====================================================
+INSTAGRAM (Reels)
+=====================================================
+
+Do Wigilii zostało 15 dni 🎄 Jak kupujesz prezenty? Znajdź swój typ 👇
+
+1️⃣ „Mam wszystko od listopada” – brawo, należy Ci się nagroda 🏆
+Tartaletka z malinami i kruszonką – 7,50 zł (zamiast 9,50 zł*)
+
+2️⃣ „Biegam od sklepu do sklepu” – zwolnij na jeden łyk 🧡
+Smoothie żółte – 10,00 zł (zamiast 12,90 zł*)
+
+3️⃣ „Najpierw jem, potem kupuję” – słusznie, na głodnego się nie wybiera 🧀
+Gofr Camembert & Prosciutto – 19,00 zł (zamiast 25,00 zł*)
+
+4️⃣ „Kupię 23 grudnia” – to masz jeszcze czas na gofra 🍅
+Gofr Mozzarella & Pomodoro – 19,00 zł (zamiast 25,00 zł*)
+
+Który typ to Ty? Napisz w komentarzu 1, 2, 3 lub 4 💬
+I oznacz osobę, która na pewno jest „czwórką” 😅
+
+📍 Park Handlowy BIG · Gorzów Wlkp.
+Promocja obowiązuje od 7 do 13 grudnia 2026 lub do wyczerpania zapasów.
+*najniższa cena z ostatnich 30 dni (przed obniżką)
+.
+.
+.
+#StKlemens #Gorzow #GorzowWielkopolski #GorzowWlkp #ParkHandlowyBIG #KawiarniaGorzow #CukierniaGorzow #GofryWytrawne #Gofry #Tartaletka #Smoothie #PrezentySwiateczne #ZakupySwiateczne #PromocjaTygodnia #Grudzien
+
+
+=====================================================
+FACEBOOK
+=====================================================
+
+Środa, 9 grudnia. Do Wigilii zostało 15 dni 🎄 Jak u Was z prezentami? Sprawdźcie, którym typem jesteście – dla każdego mamy w tym tygodniu coś w niższej cenie:
+
+1️⃣ „Mam wszystko od listopada”
+Brawo! Należy Ci się nagroda 🏆 Tartaletka z malinami i kruszonką: 7,50 zł (zamiast 9,50 zł*). Do tego kawa i można spokojnie patrzeć, jak inni biegają.
+
+2️⃣ „Biegam od sklepu do sklepu”
+Zwolnij na jeden łyk 🧡 Smoothie żółte: 10,00 zł (zamiast 12,90 zł*). Chwila przerwy między jednym sklepem a drugim.
+
+3️⃣ „Najpierw jem, potem kupuję”
+I bardzo dobrze, na głodnego się nie wybiera 🧀 Gofr Camembert & Prosciutto: 19,00 zł (zamiast 25,00 zł*). Camembert, prosciutto, rukola, orzechy włoskie i konfitura.
+
+4️⃣ „Kupię 23 grudnia”
+To masz jeszcze czas na gofra 🍅 Gofr Mozzarella & Pomodoro: 19,00 zł (zamiast 25,00 zł*). Mozzarella, pomidor, rukola, krem balsamiczny i słonecznik.
+
+Oba gofry wytrawne świetnie sprawdzą się na lunch w przerwie od świątecznych zakupów 🎁
+
+Który typ to Wy? Napiszcie w komentarzu 1, 2, 3 lub 4 👇 I oznaczcie kogoś, kto co roku kupuje prezenty na ostatnią chwilę 😅
+
+📍 St Klemens · Cukiernia & Kawiarnia
+Park Handlowy BIG, Gorzów Wielkopolski
+
+Promocja obowiązuje od 7 do 13 grudnia 2026 lub do wyczerpania zapasów.
+*najniższa cena z ostatnich 30 dni (przed obniżką)
+
+#StKlemens #Gorzow #ParkHandlowyBIG #Kawiarnia #GofryWytrawne #Tartaletka #Smoothie #Promocja #PrezentySwiateczne
+
+
+=====================================================
+STORIES – 3 pomysły na środę 9.12
+=====================================================
+1) Rano (ok. 9:00–10:00), przed rolką – naklejka "Odliczanie": "Wigilia 🎄" ustawiona na 24.12.2026.
+   Tło: zdjęcie tartaletki albo okładka rolki. Tekst: "Zostało 15 dni. A prezenty…? 👀 Dziś w południe sprawdzisz, którym typem jesteś".
+   (Kto kliknie "Przypomnij mi", dostanie powiadomienie w Wigilię – dobry moment na życzenia od St Klemens.)
+
+2) Zaraz po publikacji rolki – udostępnij rolkę w Stories + naklejka "Ankieta":
+   "Prezenty: masz już wszystko?" → "Od listopada 😇" / "Kupię 23 grudnia 🙈".
+   Pod spodem dopisek: "Zobacz, co Ci się za to należy ⬆️" (strzałka na rolkę).
+
+3) Po południu (ok. 16:00–17:00), zdjęcie obu gofrów (gofry_duo_pion.jpg) – naklejka "Quiz":
+   "Ile kosztuje w tym tygodniu gofr wytrawny?" → "25,00 zł" / "19,00 zł ✅" / "22,00 zł"
+   (poprawna odpowiedź: 19,00 zł). Dopisek: "Camembert & Prosciutto albo Mozzarella & Pomodoro · do niedzieli 13.12".
+   Zamiennie naklejka "Ankieta": "Słodko czy wytrawnie?" → "Tartaletka 🍰" / "Gofr wytrawny 🧀".
+
+Niedziela 13.12 rano (ostatni dzień promocji): naklejka "Odliczanie" – "Promocje tygodnia tylko do dziś".
