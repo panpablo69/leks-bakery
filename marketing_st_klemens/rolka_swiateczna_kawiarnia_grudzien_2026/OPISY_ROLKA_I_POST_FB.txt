@@ -1,0 +1,112 @@
+=====================================================
+ROLKA "ST KLEMENS W ŚWIĄTECZNEJ SZACIE" – grudzień 2026
+Publikacja: Facebook (rolka) – można też wrzucić na Instagram Reels
+=====================================================
+Pliki:
+- ROLKA_SWIETA_KAWIARNIA_1080x1920.mp4          → Rolka FB / Reels IG / Stories, 15 s, pion 9:16
+- ROLKA_SWIETA_KAWIARNIA_OKLADKA_1080x1920.jpg  → okładka (plansza końcowa z akcją "słodki upominek")
+- render_rolka_swieta_kawiarnia.js              → skrypt montujący (uruchamiać z folderu leks-bakery)
+
+Koncept: szybki spacer po kawiarni w formie "listy obecności" – każde ujęcie dostaje odhaczony punkt,
+a na końcu okazuje się, że brakuje tylko widza. Cięcia co 0,5–1 s, błysk na każdym cięciu, lampki i śnieg.
+
+Sceny:   0,0 s  szyld – "WIDZIELIŚCIE JUŻ St Klemens w świątecznej szacie?"
+         2,0 s  choinka                       → ✓ Choinka
+         3,0 s  prezenty pod choinką          → ✓ Prezenty
+         4,0 s  menu z papierowymi choinkami  → ✓ Świąteczne menu
+         5,0 s  gabloty z wypiekami (2 ujęcia)→ ✓ Świeże wypieki
+         6,5 s  ciasta, lada z deserami       → ✓ Ciasta i desery
+         8,0 s  tablica kredowa               → ✓ Nowości tygodnia
+         9,0 s  stoliki przy oknie            → "BRAKUJE TYLKO Ciebie."
+        10,5 s  plansza końcowa: St Klemens · "Zobacz to na żywo!" · SŁODKI UPOMINEK:
+                1 Udostępnij tę rolkę  2 Pokaż ją w kawiarni  3 Odbierz słodki upominek
+                + Park Handlowy BIG · Gorzów Wielkopolski (komplet od ok. 13,0 s)
+
+Dźwięk: wideo ma cichą ścieżkę – muzykę dodaj w aplikacji ("Dodaj audio" przy tworzeniu rolki).
+Cięcia leżą na równej siatce 0,5 s, więc najlepiej pasuje utwór ok. 120 uderzeń na minutę
+(każde cięcie wypada wtedy równo w rytm): szybki, radosny, świąteczny – dzwoneczki, swing, pop.
+Mocne wejście utworu ustaw na 2,0 s (pierwsze "✓ Choinka"), finał / refren na 10,5 s (plansza końcowa).
+
+Najlepsza pora: czwartek–piątek 17:00–19:00 albo sobota 10:00–11:00 (ludzie planują weekendowe zakupy
+w Parku Handlowym BIG). Przez pierwszą godzinę odpowiadaj na komentarze – to podbija zasięg.
+Okładka: przy publikacji wybierz "okładkę z galerii" → ROLKA_SWIETA_KAWIARNIA_OKLADKA_1080x1920.jpg.
+
+UWAGA 1 – DO UZUPEŁNIENIA PRZED PUBLIKACJĄ: do kiedy trwa akcja i co jest upominkiem. W poście poniżej
+wpisane jest "do niedzieli 20 grudnia" i "jeden upominek na osobę, do wyczerpania" – to moja propozycja,
+nie ustalenie. Na planszy w rolce nie ma dat, więc wideo nie wymaga zmian.
+UWAGA 2 – REGULAMIN FACEBOOKA: zasady stron na FB nie pozwalają uzależniać nagrody od udostępnienia posta
+na prywatnej osi czasu ("udostępnij, żeby dostać"). Takie akcje są powszechne i zwykle nic się nie dzieje,
+ale formalnie Facebook może ograniczyć zasięg albo usunąć post. Bezpieczniejsza wersja mechaniki:
+"Pokaż tę rolkę przy kasie i odbierz słodki upominek" (udostępnienie jako prośba, nie warunek) –
+tekst w wersji B poniżej. Plansza końcowa w rolce mówi "Udostępnij tę rolkę", czyli pasuje do wersji A;
+przy wersji B trzeba zmienić punkt 1 na planszy i wyrenderować rolkę ponownie (kilka minut).
+UWAGA 3: materiał źródłowy z WhatsAppa ma niską rozdzielczość (464×832 / 576×1024), więc obraz po
+powiększeniu do 1080×1920 jest lekko miękki. Jeśli są oryginały z telefonu (wysłane jako "dokument"
+albo mailem), podmienię je i rolka będzie wyraźnie ostrzejsza.
+
+
+=====================================================
+FACEBOOK – wersja A (zgodnie z planem: udostępnij + pokaż)
+=====================================================
+
+🎄 Widzieliście już St Klemens w świątecznej szacie?
+
+Choinka – jest ✅
+Prezenty – są ✅
+Świąteczne menu – jest ✅
+Gabloty pełne wypieków, ciast i deserów – są ✅
+Brakuje tylko… Was 😉
+
+🎁 A dla tych, którzy wpadną, mamy SŁODKI UPOMINEK:
+1️⃣ Udostępnij tę rolkę u siebie
+2️⃣ Pokaż ją nam w kawiarni
+3️⃣ Odbierz słodki upominek 🍪
+
+Akcja trwa do niedzieli 20 grudnia lub do wyczerpania upominków. Jeden upominek na osobę.
+
+📍 Cukiernia & Kawiarnia St Klemens
+Park Handlowy BIG • Gorzów Wielkopolski
+
+Kto wpada pierwszy? Oznacz osobę, z którą przyjdziesz na kawę ☕👇
+
+#StKlemens #GorzowWielkopolski #ParkHandlowyBIG #Cukiernia #Kawiarnia #Swieta #Gorzow #BozeNarodzenie #Choinka #SlodkiUpominek
+
+
+=====================================================
+FACEBOOK – wersja B (bezpieczna regulaminowo: wystarczy pokazać rolkę)
+=====================================================
+
+🎄 Widzieliście już St Klemens w świątecznej szacie?
+
+Choinka – jest ✅
+Prezenty – są ✅
+Świąteczne menu – jest ✅
+Gabloty pełne wypieków, ciast i deserów – są ✅
+Brakuje tylko… Was 😉
+
+🎁 Pokażcie tę rolkę przy kasie, a dostaniecie od nas SŁODKI UPOMINEK 🍪
+Będzie nam miło, jeśli podacie ją dalej – niech świąteczny klimat idzie w świat!
+
+Akcja trwa do niedzieli 20 grudnia lub do wyczerpania upominków. Jeden upominek na osobę.
+
+📍 Cukiernia & Kawiarnia St Klemens
+Park Handlowy BIG • Gorzów Wielkopolski
+
+Oznacz osobę, z którą przyjdziesz na kawę ☕👇
+
+#StKlemens #GorzowWielkopolski #ParkHandlowyBIG #Cukiernia #Kawiarnia #Swieta #Gorzow #BozeNarodzenie #Choinka #SlodkiUpominek
+
+
+=====================================================
+INSTAGRAM (Reels) – jeśli rolka pójdzie też na IG
+=====================================================
+
+Choinka ✅ prezenty ✅ świąteczne menu ✅ gabloty pełne słodkości ✅
+Brakuje tylko Ciebie 🎄☕
+
+🎁 Udostępnij tę rolkę w relacji, pokaż ją w kawiarni i odbierz słodki upominek
+(do 20 grudnia lub do wyczerpania upominków, jeden na osobę).
+
+📍 St Klemens • Park Handlowy BIG • Gorzów Wielkopolski
+
+#StKlemens #GorzowWielkopolski #ParkHandlowyBIG #Cukiernia #Kawiarnia #Swieta #Gorzow #BozeNarodzenie #Choinka #KawiarniaGorzow
