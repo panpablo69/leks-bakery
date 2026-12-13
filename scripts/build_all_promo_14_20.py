@@ -38,8 +38,21 @@ def _ph(name):
     return img_to_b64(kw), img_to_b64(pion)
 
 
-b64_trojkat, b64_trojkat_tall = _ph("trojkat")
-b64_bulka, b64_bulka_tall = _ph("bulka")
+# TRÓJKĄT: domyślnie deska na tle wnętrza kawiarni (A); --trojkat-okno = na tle okna ze śniegiem (B)
+_TROJ = "trojkat_okno" if "--trojkat-okno" in _sys.argv else "trojkat"
+# BUŁKA: domyślnie z jajkiem, rzodkiewką i szczypiorkiem (A); --bulka-jajko = samo jajko na guacamole (B)
+_BULKA = "bulka_jajko" if "--bulka-jajko" in _sys.argv else "bulka"
+# wzory wariantów zdjęć: id produktu -> dopisek w nazwie pliku (renderowany jest wtedy tylko ten produkt)
+_ALT = {}
+if _TIRA in _TIRA_WZOR:
+    _ALT["03_TIRAMISU"] = _TIRA_WZOR[_TIRA]
+if _TROJ != "trojkat":
+    _ALT["01_TROJKAT"] = "_fotoB_OKNO"
+if _BULKA != "bulka":
+    _ALT["02_BULKA_GUACAMOLE"] = "_fotoB_JAJKO"
+
+b64_trojkat, b64_trojkat_tall = _ph(_TROJ)
+b64_bulka, b64_bulka_tall = _ph(_BULKA)
 b64_tira, b64_tira_tall = _ph(_TIRA)
 
 # Ceny ze spisu promocji 14.12-20.12: 3683 Trójkąt z wiśnią, 3380 Bułka z guacamole, 2907 Ciasto tiramisu
@@ -1916,10 +1929,11 @@ def render_item(page, html_content, output_png_path, width, height, output_jpg_p
 # TEKSTY / PODGLĄD / README – generowane z listy produktów
 # ==============================================================================
 SOCIAL_DESC = {
-    "01_TARTALETKA": ("🍓", "Maliny zapieczone pod złotą, chrupiącą kruszonką na maślanym, kruchym spodzie – mały deser do kawy"),
-    "02_SMOOTHIE": ("🥭", "Żółte smoothie owocowe – porcja słońca w grudniowy dzień, na miejscu albo w butelce na wynos"),
-    "03_GOFR_CAMEMBERT": ("🧀", "Wytrawny gofr z camembertem, szynką prosciutto i rukolą"),
-    "04_GOFR_MOZZARELLA": ("🍅", "Wytrawny gofr z mozzarellą, pomidorem i rukolą"),
+    "01_TROJKAT": ("🍒", "Złociste, chrupiące ciasto francuskie z wiśniowym nadzieniem – najlepsze do kawy"),
+    "02_BULKA_GUACAMOLE": ("🥑", "Chrupiąca bułka z guacamole, jajkiem, rzodkiewką i szczypiorkiem – na śniadanie albo szybki lunch"
+                           if _BULKA == "bulka" else
+                           "Chrupiąca bułka z guacamole i jajkiem – na śniadanie albo szybki lunch"),
+    "03_TIRAMISU": ("🍰", "Puszysty krem, biszkopty nasączone kawą i kakao na wierzchu – włoski klasyk na przedświąteczne spotkania"),
 }
 
 
@@ -1930,10 +1944,10 @@ def price_line(p):
 
 def write_social_texts():
     items = "\n\n".join(f"{SOCIAL_DESC[p['id']][0]} {p['title'].upper()}\n{SOCIAL_DESC[p['id']][1]}\n👉 {price_line(p)}" for p in PRODUCTS)
-    fb_text = f"""🍓🥭 PROMOCJE TYGODNIA W ST KLEMENS 🧀🍅
+    fb_text = f"""🎄 ŚWIĄTECZNE SMAKI TYGODNIA W ST KLEMENS 🎄
 
-Masz już dość słodkiego? W tym tygodniu mamy coś dla obu drużyn – tartaletkę z malinami do kawy, żółte smoothie na orzeźwienie i dwa gofry wytrawne na lunch w trakcie świątecznych zakupów ☕
-Od poniedziałku do niedzieli (14–20.12) taniej:
+Lista prezentów coraz krótsza, a nogi coraz cięższe? Zróbcie sobie przerwę w przedświątecznym biegu ☕
+Od poniedziałku do niedzieli (14–20.12) mamy trzy powody, żeby usiąść przy naszym stoliku:
 
 {items}
 
@@ -1944,19 +1958,19 @@ Park Handlowy BIG • Gorzów Wielkopolski
 ⏰ Promocja obowiązuje od 14 do 20 grudnia 2026 r. lub do wyczerpania zapasów.
 *najniższa cena z ostatnich 30 dni przed obniżką
 
-Drużyna słodka czy wytrawna? Dajcie znać w komentarzu 👇🍓🧀
+Na słodko czy na wytrawnie? Napiszcie, co wybieracie na przerwę w zakupach 👇
 
-#StKlemens #GorzowWielkopolski #ParkHandlowyBIG #Cukiernia #Kawiarnia #Promocja #Gorzow #Tartaletka #Maliny #Smoothie #GofryWytrawne #Lunch #Grudzien
+#StKlemens #GorzowWielkopolski #ParkHandlowyBIG #Cukiernia #Kawiarnia #Promocja #Gorzow #Tiramisu #Guacamole #Wisnia #CiastoFrancuskie #Swieta #Grudzien
 """
     ig_lines = "\n".join(f"{SOCIAL_DESC[p['id']][0]} {p['title']} – {price_line(p)}" for p in PRODUCTS)
-    ig_text = f"""Słodko czy wytrawnie? W tym tygodniu nie musisz wybierać 🍓🧀
+    ig_text = f"""Przerwa w świątecznych zakupach? Mamy na nią trzy pomysły 🎄
 Cały tydzień (14–20.12) w niższych cenach:
 
 {ig_lines}
 
-Tartaletka do kawy, smoothie na witaminowy zastrzyk, a na lunch między świątecznymi zakupami – gofr wytrawny ✨
+Trójkąt z wiśnią do kawy, bułka z guacamole na śniadanie albo lunch, a tiramisu na spotkanie przed świętami ✨
 
-Co zamawiasz? 🍓, 🥭, 🧀 czy 🍅 👇
+Co zamawiasz? 🍒, 🥑 czy 🍰 👇
 
 📍 St Klemens • Cukiernia & Kawiarnia
 Park Handlowy BIG • Gorzów Wielkopolski
@@ -1965,7 +1979,7 @@ Promocja obowiązuje od 14 do 20 grudnia 2026 r. lub do wyczerpania zapasów.
 .
 .
 .
-#stklemens #gorzowwielkopolski #gorzow #gorzowwlkp #parkhandlowybig #kawiarniagorzow #cukiernia #promocjatygodnia #gorzowfood #tartaletka #maliny #smoothie #gofry #gofrywytrawne #lunch #grudzien
+#stklemens #gorzowwielkopolski #gorzow #gorzowwlkp #parkhandlowybig #kawiarniagorzow #cukiernia #promocjatygodnia #gorzowfood #tiramisu #guacamole #wisnia #ciastofrancuskie #sniadanie #swieta #grudzien
 """
     with open(os.path.join(TEXT_DIR, "POST_FACEBOOK.txt"), "w", encoding="utf-8") as f:
         f.write(fb_text)
@@ -2070,28 +2084,24 @@ def build_readme_markdown(products, with_summary):
 *Przypis prawny:* `Promocja obowiązuje od 14 do 20 grudnia 2026, lub do wyczerpania zapasów.` / `*najniższa cena z ostatnich 30 dni`
 
 ### Zdjęcia
-- Wszystkie produkty: PRAWDZIWE zdjęcia z kawiarni – gofry (WhatsApp 03.12, bez obróbki), tartaletka i smoothie
-  (WhatsApp 05.12, kadr + ciepły grading) → `scripts/compose_14_20.py` (oryginały i spis w `zdjecia_zrodlowe/`, poza repozytorium).
-- Tartaletka: wybrany wariant C (06.12) – zdjęcie z boku na drewnianej desce, widać kruszonkę i maliny w przekroju
-  (wcześniejsze ujęcia z góry: A „na stole” i B „maliny na wierzchu” tylko we wzorach).
-- Plansze zbiorcze 3w1: 3 karty – oba gofry (ta sama cena 19 zł) w jednej karcie „Gofry wytrawne” (`gofry_duo_*.jpg`).
-- Komplet: `python scripts/build_all_promo_14_20.py --tartaletka-bok`, wzory: `--wzory`
-- Motyw świąteczny (jak herbaty i rolki grudniowe): `scripts/xmas_theme2.py` – zieleń świerku, złoto, bordowe cenówki, bombki, śnieg; dawne kremowe tło: `--klasyczny`
+- Wszystkie produkty: PRAWDZIWE zdjęcia z kawiarni – tiramisu (iPhone 12.12), trójkąt z wiśnią i bułka z guacamole
+  (WhatsApp 13.12, stolik przy oknie) → kadr + ciepły grading w `scripts/compose_14_20.py`
+  (oryginały i spis w `zdjecia_zrodlowe/`, poza repozytorium).
+- Warianty zdjęć (flagi skryptu): trójkąt A wnętrze kawiarni / B `--trojkat-okno`; bułka A z rzodkiewką i szczypiorkiem /
+  B `--bulka-jajko`; tiramisu A kawałek na wprost / B `--tiramisu-skos` / C `--tiramisu-cale`.
+- Komplet: `python scripts/build_all_promo_14_20.py`, wzory: `--wzory`
+- Motyw świąteczny v2: `scripts/xmas_theme2.py` – gałązki świerku w rogach, zdjęcie w łuku ze złotą ramką, cenówka-bombka
+  na złotej nitce; zieleń świerku (domyślnie) albo `--bordo`; dawne kremowe tło: `--klasyczny`
 
 ### Pliki
-#### 🎨 `01_WZORY_PROJEKTOW/` – wzory zaakceptowane 05.12 (tartaletka wariant B, 06.12 zamiana na wariant C – z boku)
-- `WZOR_PORTRET_1080x1350_*`, `WZOR_KWADRAT_1080x1080_ZBIORCZY_3W1`, `PODGLAD_WZOROW.jpg`
+#### 🎨 `01_WZORY_PROJEKTOW/`
+- `WZOR_PORTRET_1080x1350_*` (także warianty `_BORDO`, `_fotoB_*`, `_fotoC_*`), `WZOR_KWADRAT_1080x1080_ZBIORCZY_3W1`
 {body}
 #### 📝 `05_TEKSTY_SOCIAL_MEDIA/`
 - `POST_FACEBOOK.txt`, `POST_INSTAGRAM.txt`
 
 #### 🎬 `06_ROLKA_INSTAGRAM/`
-- `ROLKA_GOFRY_WYTRAWNE_1080x1920.mp4` (19 s) + `ROLKA_GOFRY_OKLADKA_1080x1920.jpg`
-- `OPISY_ROLKA.txt` – koncept, momenty pod muzykę, teksty IG/FB/Stories
-- Odtworzenie: `node marketing_st_klemens/promocja_14_20_grudnia_2026/06_ROLKA_INSTAGRAM/render_rolka_gofry.js` (z folderu leks-bakery, `FFMPEG=` ścieżka do ffmpeg)
-- `ROLKA_TYPY_1080x1920.mp4` (21,5 s) + `ROLKA_TYPY_OKLADKA_1080x1920.jpg` – rolka na środę 9.12: „Jak kupujesz prezenty? 4 typy” = 4 produkty z cenami
-- `OPISY_ROLKA_TYPY.txt` – koncept, oś czasu, muzyka, opisy IG/FB, Stories i pora publikacji (9.12)
-- Odtworzenie: `node marketing_st_klemens/promocja_14_20_grudnia_2026/06_ROLKA_INSTAGRAM/render_rolka_typy.js` (z folderu leks-bakery, `FFMPEG=` ścieżka do ffmpeg)
+- rolka tygodnia + okładka + `OPISY_ROLKA.txt` (plan montażu i teksty publikacji)
 
 ---
 Podgląd w przeglądarce: [PODGLAD_PAKIETU_PROMO.html](PODGLAD_PAKIETU_PROMO.html)
@@ -2110,18 +2120,18 @@ def render_wzory():
     """Etap 1 (14.12-20.12): tylko wzory do akceptacji (portret IG 1080x1350 na produkt + kwadrat zbiorczy 3w1).
     Produkty bez zdjęcia są pomijane; plansza zbiorcza powstaje dopiero, gdy są wszystkie zdjęcia."""
     os.makedirs(WZORY_DIR, exist_ok=True)
-    suf = ("_BORDO" if _WARIANT == "bordo" else "") + _TIRA_WZOR.get(_TIRA, "")
+    suf = "_BORDO" if _WARIANT == "bordo" else ""
     ready = [p for p in PRODUCTS if p["b64"]]
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         page = browser.new_page(device_scale_factor=1)
         for prod in ready:
-            if _TIRA in _TIRA_WZOR and prod["id"] != "03_TIRAMISU":
+            if _ALT and prod["id"] not in _ALT:
                 continue
-            stem = f"WZOR_PORTRET_1080x1350_{prod['id']}{suf}"
+            stem = f"WZOR_PORTRET_1080x1350_{prod['id']}{suf}{_ALT.get(prod['id'], '')}"
             render_item(page, html_ig_portrait(prod), os.path.join(WZORY_DIR, stem + ".png"), 1080, 1350,
                         output_jpg_path=os.path.join(WZORY_DIR, stem + ".jpg"))
-        if len(ready) == len(PRODUCTS) and _TIRA not in _TIRA_WZOR:
+        if len(ready) == len(PRODUCTS) and not _ALT:
             stem = "WZOR_KWADRAT_1080x1080_ZBIORCZY_3W1" + suf
             render_item(page, html_social_summary_square(), os.path.join(WZORY_DIR, stem + ".png"), 1080, 1080,
                         output_jpg_path=os.path.join(WZORY_DIR, stem + ".jpg"))
@@ -2235,7 +2245,7 @@ def main():
                     output_jpg_path=os.path.join(IG_DIR, "INSTAGRAM_STORIES_1080x1920_ZBIORCZY_3W1.jpg"))
 
         browser.close()
-    print("\nAll formats for all 4 products and summary boards rendered successfully!")
+    print("\nAll formats for all products and summary boards rendered successfully!")
 
 if __name__ == "__main__":
     main()

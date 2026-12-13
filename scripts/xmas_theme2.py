@@ -175,7 +175,7 @@ def _fir_corner(w, u, mirror, seed, hang=True):
             f'<g {tf}>{g}{berries}{hangs}</g></svg>')
 
 
-def decor(w, h, seed=23, fir=1.0):
+def decor(w, h, seed=23, fir=1.0, hang=True, clear_left=False):
     rnd = random.Random(seed + w * 7 + h)
     u = min(w, h) / 1080.0          # skala względem 1080 px
     out = []
@@ -191,6 +191,8 @@ def decor(w, h, seed=23, fir=1.0):
         x, y = rnd.uniform(0, w - 40 * u), rnd.uniform(0.12 * h, h - 40 * u)
         if w <= h and ((y < 0.2 * h and 0.16 * w < x < 0.84 * w) or y > 0.855 * h):
             continue                    # nie pod nagłówkiem / nazwą produktu ani pod stopką
+        if clear_left and 0.02 * w < x < 0.5 * w:
+            continue                    # poziome plansze produktu: lewa kolumna to tekst (logo, nazwa, cena, stopka)
         out.append(_spark(x, y, rnd.uniform(14, 40) * u, round(rnd.uniform(0.25, 0.7), 2), rnd.choice([0, 0, 45])))
     # bokeh światełek
     for _ in range(6):
@@ -199,17 +201,21 @@ def decor(w, h, seed=23, fir=1.0):
                    f'width:{s:.0f}px;height:{s:.0f}px;opacity:{rnd.uniform(0.22, 0.5):.2f}"></i>')
     # gałązki świerku w górnych rogach
     if fir > 0:
-        out.append(_fir_corner(w, u * fir, False, 3))
+        out.append(_fir_corner(w, u * fir, False, 3, hang=hang))
         out.append(_fir_corner(w, u * fir, True, 8, hang=False))
     return "".join(out)
 
 
 def apply(html, w, h):
-    fir = 1.0
+    fir, hang, clear_left, extra = 1.0, True, False, ""
     if "cards-grid" in html:            # plansze zbiorcze – tytuły kart blisko górnych rogów
         fir = 0.62
-    elif w > h:
-        fir = 0.8
+    elif w > h:                         # poziome plansze produktu (TV, FB link): logo stoi w lewym górnym rogu
+        fir, hang, clear_left = 0.6, False, True
+        if h <= 700:                    # FB 1200x630 – logo zaczynało się pod gałązką
+            extra = f".left-col {{ padding-top:{int(0.105 * h)}px !important; }}"
+    elif h >= 1.7 * w:                  # stories – dłuższa nazwa produktu wchodziła pod nitkę bombki-cenówki
+        extra = ".hero-title { font-size:64px !important; }"
     for a, b in _color_map():
         html = html.replace(a, b)
     html = html.replace("Zapraszamy na wyjątkowe smaki!", "Świąteczne smaki tygodnia")
@@ -218,7 +224,7 @@ def apply(html, w, h):
                             '<div class="xmas-script">Świąteczne smaki tygodnia</div>\n  <div class="hero-title-wrap">', 1)
     html = html.replace("<style>", '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes'
                                    '&display=swap"><style>', 1)
-    html = html.replace("</style>", _extra_css() + "\n</style>", 1)
+    html = html.replace("</style>", _extra_css() + "\n" + extra + "\n</style>", 1)
     i = html.find("<body")
     j = html.find(">", i) + 1
-    return html[:j] + "\n" + decor(w, h, fir=fir) + html[j:]
+    return html[:j] + "\n" + decor(w, h, fir=fir, hang=hang, clear_left=clear_left) + html[j:]
