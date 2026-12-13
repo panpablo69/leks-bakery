@@ -1,0 +1,107 @@
+=====================================================
+ROLKA "ZA OKNEM ZIMA" – promocja 14.12–20.12.2026
+Publikacja: poniedziałek 14.12.2026 (start promocji)
+=====================================================
+Pliki:
+- ROLKA_ZIMA_1080x1920.mp4           → Reels IG + Rolka FB (+ Stories), 18 s, pion 9:16
+- ROLKA_ZIMA_OKLADKA_1080x1920.jpg   → okładka rolki (plansza końcowa: 3 produkty z cenami)
+- render_rolka_zima.js               → skrypt montujący (uruchamiać z folderu leks-bakery)
+- kadry/                             → kadry 9:16 ze zdjęć (python scripts/compose_rolka_14_20.py)
+
+Cel: widz ma nabrać ochoty na ciepłą przerwę w zakupach i zapamiętać trzy niższe ceny tygodnia.
+Koncept: prawdziwe zdjęcia z kawiarni – za szybą śnieg, na stoliku wypieki. "Za oknem ZIMA" → cięcie
+na ciepłe wnętrze: "W środku 3 powody, żeby wejść" → trzy produkty na pełnym ekranie, każdy z ceną
+na bombce → szron z okna zabiela ekran → plansza z trzema cenami i pytaniem do widza.
+Zrobiona według zasad ze Szkoły filmowej (klatka zero = gotowy kadr, zwykłe cięcia bez błysków,
+jeden moment główny, napisy poza strefami zasłanianymi przez aplikację).
+
+Oś czasu:
+   0,0 s  hook: trójkąty przy oknie, pada śnieg, powolny najazd z okna na deskę – "Za oknem ZIMA"
+   1,5 s  cięcie na ciepłe zbliżenie – "W środku 3 powody, żeby wejść"
+   3,1 s  TRÓJKĄT Z WIŚNIĄ: trzy ujęcia pod różnymi kątami (3,1 / 3,45 / 3,8 s), od 4,15 s jedno ujęcie;
+          bombka z ceną spada 4,3 s, nowa cena 4,20 zł widoczna od ok. 5,1 s
+   6,3 s  BUŁKA Z GUACAMOLE: bombka 6,85 s, cena 10,90 zł od ok. 7,7 s, cięcie na zbliżenie przekroju 7,9 s
+   9,3 s  CIASTO TIRAMISU: całe ciasto, bombka 9,85 s, cena 45,00 zł od ok. 10,7 s, cięcie na kawałek 11,0 s
+  12,9 s  obraz staje, szron zabiela ekran (zatrzymanie przed planszą)
+  13,5 s  MOMENT GŁÓWNY: plansza "Świąteczne smaki tygodnia" – 3 produkty z cenami, "TYLKO 14–20 GRUDNIA"
+  15,4 s  pytanie "Na słodko czy na wytrawnie?"   (koniec 18,0 s)
+
+Dźwięk: wideo ma cichą ścieżkę – muzykę dodaj w aplikacji (Reels → ikona nutki "Audio"; na FB "Dodaj audio").
+Charakter: spokojny, ciepły, zimowo-świąteczny utwór instrumentalny (pianino / dzwonki / lekki swing),
+średnie tempo – bez mocnego bitu, bo sceny produktów mają celowo różną długość.
+Ustawienie fragmentu: spokojny wstęp na 0,0–1,5 s, wejście melodii na 1,5 s (cięcie na ciepłe wnętrze),
+kolejne akcenty 3,1 / 6,3 / 9,3 s (produkty). Najważniejsze: na 12,9 s muzyka powinna przycichnąć albo
+mieć pauzę, a na 13,5 s wejść mocniej (refren / finał) – to moment planszy z cenami.
+
+Najlepsza pora: poniedziałek 14.12, 11:30–12:30 (przerwa obiadowa – w rolce jest bułka na lunch,
+a zasięg rośnie przez kilka godzin, więc szczyt wypadnie po południu, kiedy ludzie jadą na zakupy
+do Parku Handlowego BIG). Rezerwowo: poniedziałek 17:00–18:00.
+Pierwsze 30–60 minut po publikacji odpowiadaj na komentarze – to podbija zasięg.
+Okładka: w IG ustaw "okładkę z galerii" → plik ROLKA_ZIMA_OKLADKA_1080x1920.jpg.
+
+UWAGA 1: cena tiramisu 45,00 zł podana bez jednostki (spis promocji nie mówi, czy to całe ciasto, czy kg).
+         W rolce widać całe ciasto i kawałek. Jeśli trzeba dopisać "/kg" albo "całe ciasto" – daj znać.
+UWAGA 2: opisy produktów ("ciasto francuskie z wiśniowym nadzieniem", skład bułki i tiramisu) są
+         odczytane ze zdjęć i nazw – sprawdź przed publikacją.
+UWAGA 3: po kilku dniach od publikacji spisz statystyki rolki (wyświetlenia, średni czas oglądania,
+         ile osób zostało po 3 s, obejrzenia do końca, udostępnienia, zapisy, komentarze) – trafią
+         do dziennika filmów i pomogą przy następnych rolkach.
+
+
+=====================================================
+INSTAGRAM (Reels)
+=====================================================
+
+Za oknem zima ❄️ A w środku? Trzy powody, żeby wejść i się ogrzać 👇
+
+🍒 Trójkąt z wiśnią – 4,20 zł (zamiast 5,50 zł*)
+🥑 Bułka z guacamole – 10,90 zł (zamiast 13,90 zł*)
+🍰 Ciasto tiramisu – 45,00 zł (zamiast 58,00 zł*)
+
+Tylko do niedzieli, 14–20 grudnia. Przerwa w świątecznych zakupach sama się nie zrobi ☕
+
+Na słodko czy na wytrawnie? Napisz w komentarzu 👇
+
+📍 St Klemens • Cukiernia & Kawiarnia
+Park Handlowy BIG • Gorzów Wielkopolski
+Promocja obowiązuje od 14 do 20 grudnia 2026 r. lub do wyczerpania zapasów.
+*najniższa cena z ostatnich 30 dni przed obniżką
+.
+.
+.
+#stklemens #gorzowwielkopolski #gorzow #gorzowwlkp #parkhandlowybig #kawiarniagorzow #cukiernia #promocjatygodnia #gorzowfood #zima #tiramisu #guacamole #wisnia #ciastofrancuskie #swieta #grudzien
+
+
+=====================================================
+FACEBOOK (Rolka)
+=====================================================
+
+❄️ Za oknem zima. A w środku? Trzy powody, żeby wejść i się ogrzać ☕
+
+W tym tygodniu (14–20.12) taniej:
+
+🍒 TRÓJKĄT Z WIŚNIĄ – 4,20 zł (zamiast 5,50 zł*)
+Złociste, chrupiące ciasto francuskie z wiśniowym nadzieniem
+
+🥑 BUŁKA Z GUACAMOLE – 10,90 zł (zamiast 13,90 zł*)
+Z jajkiem, rzodkiewką i szczypiorkiem – na śniadanie albo szybki lunch
+
+🍰 CIASTO TIRAMISU – 45,00 zł (zamiast 58,00 zł*)
+Puszysty krem, biszkopty nasączone kawą i kakao na wierzchu
+
+Wpadnijcie w przerwie świątecznych zakupów. Na słodko czy na wytrawnie? Dajcie znać w komentarzu 👇
+
+📍 Cukiernia & Kawiarnia St Klemens
+Park Handlowy BIG • Gorzów Wielkopolski
+
+⏰ Promocja obowiązuje od 14 do 20 grudnia 2026 r. lub do wyczerpania zapasów.
+*najniższa cena z ostatnich 30 dni przed obniżką
+
+#StKlemens #GorzowWielkopolski #ParkHandlowyBIG #Cukiernia #Kawiarnia #Promocja #Gorzow #Zima #Tiramisu #Guacamole #Swieta
+
+
+=====================================================
+STORIES (udostępnienie rolki)
+=====================================================
+Naklejka z pytaniem albo ankieta: "Na słodko czy na wytrawnie?" → odpowiedzi: 🍒 słodko / 🥑 wytrawnie
+Dopisek: "Nowe ceny tylko do niedzieli 20.12"
