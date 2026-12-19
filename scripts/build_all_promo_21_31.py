@@ -2085,6 +2085,12 @@ def build_readme_markdown(products, with_summary):
 #### 📝 `05_TEKSTY_SOCIAL_MEDIA/`
 - `POST_FACEBOOK.txt`, `POST_INSTAGRAM.txt`
 
+#### 🎬 `06_ROLKA_INSTAGRAM/`
+- `ROLKA_KONIEC_ROKU_1080x1920.mp4` (18,5 s) + `ROLKA_KONIEC_ROKU_OKLADKA_1080x1920.jpg` – rolka „Jak kończysz ten rok?” z prawdziwych zdjęć
+- `OPISY_ROLKA.txt` – koncept, oś czasu, wskazówki do muzyki, opisy IG/FB, Stories i pora publikacji
+- Odtworzenie: `python scripts/compose_rolka_21_31.py` (kadry 9:16), potem
+  `node marketing_st_klemens/promocja_21_31_grudnia_2026/06_ROLKA_INSTAGRAM/render_rolka_koniec_roku.js` (z folderu leks-bakery, `FFMPEG=` ścieżka do ffmpeg)
+
 ---
 Podgląd w przeglądarce: [PODGLAD_PAKIETU_PROMO.html](PODGLAD_PAKIETU_PROMO.html)
 """

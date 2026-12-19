@@ -1,0 +1,111 @@
+=====================================================
+ROLKA "JAK KOŃCZYSZ TEN ROK?" – promocja 21.12–31.12.2026
+Publikacja: poniedziałek 21.12.2026 (start promocji)
+=====================================================
+Pliki:
+- ROLKA_KONIEC_ROKU_1080x1920.mp4           → Reels IG + Rolka FB (+ Stories), 18,5 s, pion 9:16
+- ROLKA_KONIEC_ROKU_OKLADKA_1080x1920.jpg   → okładka rolki (plansza końcowa: 3 produkty z cenami na bombkach)
+- render_rolka_koniec_roku.js               → skrypt montujący (uruchamiać z folderu leks-bakery)
+- kadry/                                    → kadry 9:16 ze zdjęć (python scripts/compose_rolka_21_31.py)
+
+Cel: widz ma wybrać swój smak na koniec roku (i napisać go w komentarzu) oraz zapamiętać trzy niższe ceny.
+Koncept: pytanie "Jak kończysz ten ROK?" i trzy odpowiedzi na prawdziwych zdjęciach z kawiarni:
+na SŁODKO (croissant), na CIEPŁO (latte), na LEKKO (sałatka). Każda cena wisi na bombce, jak na plakatach.
+Na końcu bombka z ceną rośnie, wypełnia ekran i odsłania planszę z trzema cenami i pytaniem do widza.
+Zrobiona według zasad ze Szkoły filmowej (klatka zero = gotowy kadr, zwykłe cięcia bez błysków,
+jeden moment główny, napisy poza strefami zasłanianymi przez aplikację).
+
+Oś czasu:
+   0,0 s  hook: croissanty na desce, w tle choinka i prezenty, powolny najazd na deskę – "Jak kończysz ten ROK?"
+   1,7 s  NA SŁODKO – Croissant z mascarpone i owocami: trzy ujęcia coraz bliżej (1,7 / 2,05 / 2,4 s),
+          od 2,75 s zbliżenie; bombka z ceną spada 3,0 s, nowa cena 14,00 zł widoczna od ok. 3,8 s
+   5,3 s  NA CIEPŁO – Latte Pumpkin Spice: zbliżenie na bitą śmietanę, bombka 5,8 s, cena 16,00 zł od ok. 6,6 s,
+          cięcie na całą szklankę przy oknie 7,1 s
+   8,5 s  NA LEKKO – Sałatka grecka: miseczki pod pokrywkami → otwarte (9,0 s) → zbliżenie (9,5 s),
+          bombka 9,8 s, cena 12,00 zł od ok. 10,6 s, dopisek "po świętach jak znalazł" od 11,0 s
+  12,3 s  obraz staje, bombka z ceną rośnie i wypełnia ekran (zatrzymanie przed planszą)
+  12,9 s  MOMENT GŁÓWNY: plansza "Świąteczne smaki do końca roku" – 3 produkty z cenami, "DO KOŃCA ROKU 21–31 GRUDNIA"
+  15,0 s  pytanie "Słodko, ciepło czy lekko?"   (koniec 18,5 s)
+
+Dźwięk: wideo ma cichą ścieżkę – muzykę dodaj w aplikacji (Reels → ikona nutki "Audio"; na FB "Dodaj audio").
+Charakter: ciepły, świąteczny utwór instrumentalny (pianino / dzwonki / lekki swing), średnie tempo –
+bez mocnego bitu, bo sceny produktów mają celowo różną długość.
+Ustawienie fragmentu: spokojny wstęp na 0,0–1,7 s, wejście melodii na 1,7 s (seria szybkich cięć),
+kolejne akcenty 5,3 / 8,5 s (produkty). Najważniejsze: na 12,3 s muzyka powinna przycichnąć albo
+mieć pauzę, a na 12,9 s wejść mocniej (refren / finał) – to moment planszy z cenami.
+
+Najlepsza pora: poniedziałek 21.12, 11:30–12:30 (przerwa obiadowa; zasięg rośnie przez kilka godzin,
+więc szczyt wypadnie po południu, kiedy ludzie jadą na ostatnie zakupy do Parku Handlowego BIG).
+Rezerwowo: poniedziałek 17:00–18:00. Rolkę warto przypomnieć w Stories w niedzielę 27.12
+(po świętach najlepiej pasuje "na lekko").
+Pierwsze 30–60 minut po publikacji odpowiadaj na komentarze – to podbija zasięg.
+Okładka: w IG ustaw "okładkę z galerii" → plik ROLKA_KONIEC_ROKU_OKLADKA_1080x1920.jpg.
+
+UWAGA 1: opisy produktów (mascarpone, borówki, malinowa posypka; bita śmietana z ciasteczkową kruszonką;
+         ogórek, pomidor, czerwona cebula, oliwki, ser sałatkowy) są odczytane ze zdjęć i nazw –
+         sprawdź przed publikacją.
+UWAGA 2: rolka i opisy mówią "21–31 grudnia". Jeśli kawiarnia jest w któreś dni zamknięta albo
+         otwarta krócej (Wigilia, święta, sylwester) – dopisz godziny w opisie.
+UWAGA 3: w ujęciu z całą szklanką latte widać jesienny bukiet w słoiku (prawdziwe zdjęcie, bez retuszu).
+UWAGA 4: po kilku dniach od publikacji spisz statystyki rolki (wyświetlenia, średni czas oglądania,
+         ile osób zostało po 3 s, obejrzenia do końca, udostępnienia, zapisy, komentarze) – trafią
+         do dziennika filmów i pomogą przy następnych rolkach.
+
+
+=====================================================
+INSTAGRAM (Reels)
+=====================================================
+
+Jak kończysz ten rok? 🎄 Mamy trzy odpowiedzi 👇
+
+🥐 Na słodko: croissant z mascarpone i owocami – 14,00 zł (zamiast 16,00 zł*)
+☕ Na ciepło: latte pumpkin spice – 16,00 zł (zamiast 19,50 zł*)
+🥗 Na lekko: sałatka grecka – 12,00 zł (zamiast 15,00 zł*)
+
+Do końca roku, 21–31 grudnia. Między prezentami a sylwestrem też trzeba coś zjeść ✨
+
+Słodko, ciepło czy lekko? Napisz w komentarzu 👇
+
+📍 St Klemens • Cukiernia & Kawiarnia
+Park Handlowy BIG • Gorzów Wielkopolski
+Promocja obowiązuje od 21 do 31 grudnia 2026 r. lub do wyczerpania zapasów.
+*najniższa cena z ostatnich 30 dni przed obniżką
+.
+.
+.
+#stklemens #gorzowwielkopolski #gorzow #gorzowwlkp #parkhandlowybig #kawiarniagorzow #cukiernia #promocja #gorzowfood #swieta #croissant #pumpkinspice #latte #salatkagrecka #koniecroku #grudzien
+
+
+=====================================================
+FACEBOOK (Rolka)
+=====================================================
+
+🎄 Jak kończysz ten rok? Mamy trzy odpowiedzi ✨
+
+Do końca roku (21–31.12) taniej:
+
+🥐 NA SŁODKO: CROISSANT Z MASCARPONE I OWOCAMI – 14,00 zł (zamiast 16,00 zł*)
+Maślany croissant z kremem mascarpone i owocami
+
+☕ NA CIEPŁO: LATTE PUMPKIN SPICE – 16,00 zł (zamiast 19,50 zł*)
+Korzenna latte z bitą śmietaną – na rozgrzanie po zakupach
+
+🥗 NA LEKKO: SAŁATKA GRECKA – 12,00 zł (zamiast 15,00 zł*)
+Świeże warzywa, oliwki i ser – po świętach jak znalazł
+
+Wpadnijcie między prezentami a sylwestrem. Słodko, ciepło czy lekko? Dajcie znać w komentarzu 👇
+
+📍 Cukiernia & Kawiarnia St Klemens
+Park Handlowy BIG • Gorzów Wielkopolski
+
+⏰ Promocja obowiązuje od 21 do 31 grudnia 2026 r. lub do wyczerpania zapasów.
+*najniższa cena z ostatnich 30 dni przed obniżką
+
+#StKlemens #GorzowWielkopolski #ParkHandlowyBIG #Cukiernia #Kawiarnia #Promocja #Gorzow #Swieta #Croissant #PumpkinSpice #SalatkaGrecka
+
+
+=====================================================
+STORIES (udostępnienie rolki)
+=====================================================
+Naklejka z ankietą: "Jak kończysz ten rok?" → odpowiedzi: 🥐 słodko / ☕ ciepło / 🥗 lekko
+Dopisek: "Nowe ceny do 31.12"

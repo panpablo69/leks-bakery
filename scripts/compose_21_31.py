@@ -59,7 +59,8 @@ def latte():
 
 
 # ---------------------------------------------------------------- SAŁATKA GRECKA
-def salatka():
+def salatka_tlo():
+    """Zdjęcie z otwartymi miseczkami po poprawie tła (1920x2560, po gradingu) – używa go też rolka."""
     full = c.load("salatka_otwarte_A_2026-12-19_16.16.35.jpeg")               # 3840x5120
     img = cv2.resize(full, (1920, 2560), interpolation=cv2.INTER_AREA)
     s = 1.6                                                                   # punkty w skali 1200x1600
@@ -73,7 +74,11 @@ def salatka():
     bm = np.clip(1 - d / (150 * s), 0, 1) ** 1.3
     out = lens_blur(out, bm, 22)
     dbg("salatka_fill.jpg", out)
-    g = c.warm(out, wb=False, extra=(1.06, 1.0, 0.90), contrast=1.06, sat=1.12, glow=0.10, vignette=0.22)
+    return c.warm(out, wb=False, extra=(1.06, 1.0, 0.90), contrast=1.06, sat=1.12, glow=0.10, vignette=0.22)
+
+
+def salatka():
+    g, s = salatka_tlo(), 1.6
     save_kw("salatka", g, 0.455, 0.555, zoom=1.06)
     e = k.extend_blat(g, 0, int(150 * s), strip=60)
     save_pion("salatka", e, 0.43, 0.5, zoom=1.0)
