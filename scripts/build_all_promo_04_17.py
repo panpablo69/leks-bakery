@@ -1913,7 +1913,7 @@ def render_item(page, html_content, output_png_path, width, height, output_jpg_p
 # TEKSTY / PODGLĄD / README – generowane z listy produktów
 # ==============================================================================
 SOCIAL_DESC = {
-    "01_TORTILLA": ("🌯", "Tortilla z mozzarellą, pomidorem, chrupiącą sałatą i pesto – lekki lunch, po którym nie chce się spać"),
+    "01_TORTILLA": ("🌯", "Tortilla z mozzarellą, pomidorem i chrupiącą sałatą – lekki lunch, po którym nie chce się spać"),
     "02_MATCHA_MANGO": ("🍵", "Trzy warstwy w jednej szklance: mango, mleko i zielona matcha na lodzie – energia w innym kolorze niż kawa"),
     "03_CROISSANT": ("🥐", "Maślany croissant z kremem z mascarpone, borówkami i malinową posypką – bo styczeń też zasługuje na coś słodkiego"),
 }
@@ -2069,7 +2069,7 @@ def build_readme_markdown(products, with_summary):
 - Wszystkie produkty: PRAWDZIWE zdjęcia z kawiarni → `scripts/compose_04_17.py`
   (oryginały i spis w `zdjecia_zrodlowe/`, poza repozytorium).
 - Tortilla z mozzarellą (WhatsApp 31.12): w tle lady stały świąteczne ozdoby – tło nad deską odbarwione i rozmyte,
-  tortille i deska bez zmian. Skład w opisach (mozzarella, pomidor, sałata, pesto) odczytany ze zdjęcia – do potwierdzenia.
+  tortille i deska bez zmian. Skład w opisach (mozzarella, pomidor, sałata) odczytany ze zdjęcia – do potwierdzenia.
 - Matcha Mango (WhatsApp 31.12): ujęcie przy ladzie, kadr + lekki grading, dwa paprochy z blatu usunięte.
 - Croissant z mascarpone i owocami: to samo zdjęcie co w promocji 21–31.12.
 - Komplet: `python scripts/build_all_promo_04_17.py`, wzory: `--wzory` (systemowy Python 3.13)

@@ -12,7 +12,7 @@
 - Wszystkie produkty: PRAWDZIWE zdjęcia z kawiarni → `scripts/compose_04_17.py`
   (oryginały i spis w `zdjecia_zrodlowe/`, poza repozytorium).
 - Tortilla z mozzarellą (WhatsApp 31.12): w tle lady stały świąteczne ozdoby – tło nad deską odbarwione i rozmyte,
-  tortille i deska bez zmian. Skład w opisach (mozzarella, pomidor, sałata, pesto) odczytany ze zdjęcia – do potwierdzenia.
+  tortille i deska bez zmian. Skład w opisach (mozzarella, pomidor, sałata) odczytany ze zdjęcia – do potwierdzenia.
 - Matcha Mango (WhatsApp 31.12): ujęcie przy ladzie, kadr + lekki grading, dwa paprochy z blatu usunięte.
 - Croissant z mascarpone i owocami: to samo zdjęcie co w promocji 21–31.12.
 - Komplet: `python scripts/build_all_promo_04_17.py`, wzory: `--wzory` (systemowy Python 3.13)
