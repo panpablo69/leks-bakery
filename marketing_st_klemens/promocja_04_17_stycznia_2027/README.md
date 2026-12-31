@@ -74,7 +74,10 @@
 - `POST_FACEBOOK.txt`, `POST_INSTAGRAM.txt`
 
 #### 🎬 `06_ROLKA_INSTAGRAM/`
-- rolka powstaje po akceptacji planu montażu (patrz `Szkola_filmowa/`)
+- `ROLKA_POSTANOWIENIA_1080x1920.mp4` (18 s) + `ROLKA_POSTANOWIENIA_OKLADKA_1080x1920.jpg` – rolka „Postanowienia, które smakują” z prawdziwych zdjęć
+- `OPISY_ROLKA.txt` – koncept, oś czasu, wskazówki do muzyki, opisy IG/FB, Stories i pora publikacji
+- Odtworzenie: `python scripts/compose_rolka_04_17.py` (kadry 9:16), potem
+  `node marketing_st_klemens/promocja_04_17_stycznia_2027/06_ROLKA_INSTAGRAM/render_rolka_postanowienia.js` (z folderu leks-bakery, `FFMPEG=` ścieżka do ffmpeg)
 
 ---
 Podgląd w przeglądarce: [PODGLAD_PAKIETU_PROMO.html](PODGLAD_PAKIETU_PROMO.html)

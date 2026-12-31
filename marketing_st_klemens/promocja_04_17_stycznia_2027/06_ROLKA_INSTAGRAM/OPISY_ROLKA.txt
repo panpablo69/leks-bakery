@@ -1,0 +1,116 @@
+=====================================================
+ROLKA "POSTANOWIENIA, KTÓRE SMAKUJĄ" – promocja 04.01–17.01.2027
+Publikacja: poniedziałek 04.01.2027 (start promocji)
+=====================================================
+Pliki:
+- ROLKA_POSTANOWIENIA_1080x1920.mp4           → Reels IG + Rolka FB (+ Stories), 18 s, pion 9:16
+- ROLKA_POSTANOWIENIA_OKLADKA_1080x1920.jpg   → okładka rolki (plansza końcowa: 3 produkty z cenami)
+- render_rolka_postanowienia.js               → skrypt montujący (uruchamiać z folderu leks-bakery)
+- kadry/                                      → kadry 9:16 ze zdjęć (python scripts/compose_rolka_04_17.py)
+
+Cel: widz ma się uśmiechnąć przy trzecim postanowieniu, zapamiętać trzy niższe ceny i napisać
+w komentarzu swoje postanowienie.
+Koncept: lista postanowień noworocznych na prawdziwych zdjęciach z kawiarni. Dwa pierwsze dają się
+odhaczyć (jeść lżej → tortilla, mniej kawy → matcha mango), trzecie – "zero słodyczy" – zostaje
+skreślone z odręcznym dopiskiem "no, prawie…" i wjeżdża croissant. Cena zawsze na miedzianym krążku
+z czapą śniegu, jak na zimowych plakatach. Na końcu zaspa śniegu podnosi się z dołu i odsłania
+planszę z trzema cenami i pytaniem do widza.
+Zrobiona według zasad ze Szkoły filmowej (klatka zero = gotowy kadr, zwykłe cięcia bez błysków,
+jeden moment główny, napisy poza strefami zasłanianymi przez aplikację). Styl zimowy, już nie świąteczny.
+
+Oś czasu:
+   0,0 s  hook: zbliżenie na przekrój tortilli, sypie drobny śnieg, powolny odjazd – "Postanowienia NOWOROCZNE?"
+   2,0 s  POSTANOWIENIE NR 1 "Jeść LŻEJ" – całe tortille na desce
+   3,0 s  ptaszek w kratce + bliższy kadr, nazwa "Tortilla z mozzarellą"; cenówka 3,55 s, nowa cena 13,00 zł od ok. 4,1 s
+   5,4 s  POSTANOWIENIE NR 2 "MNIEJ kawy" – matcha mango przy ladzie
+   6,3 s  ptaszek + zbliżenie na warstwy, nazwa "Matcha Mango"; 7,2 s cała szklanka przy oknie,
+          cenówka 7,3 s, nowa cena 18,00 zł od ok. 7,9 s
+   8,8 s  MOMENT GŁÓWNY: zimowe tło, POSTANOWIENIE NR 3 "ZERO słodyczy" – chwila ciszy,
+          9,6 s kreska skreśla napis, 9,9 s odręczny dopisek "no, prawie…"
+  10,6 s  Croissant z mascarpone i owocami (postanowienie zostaje skreślone u góry); 11,5 s zbliżenie,
+          cenówka 11,6 s, nowa cena 14,00 zł od ok. 12,2 s
+  12,95 s zaspa śniegu podnosi się z dołu (obraz staje) i odsłania planszę końcową
+  13,5 s  plansza "Zimowe smaki stycznia" – 3 produkty z cenami, "ZIMOWE PROMOCJE 4–17 STYCZNIA", adres
+  15,2 s  pytanie "A Twoje postanowienie?"   (koniec 18,0 s)
+
+Dźwięk: wideo ma cichą ścieżkę – muzykę dodaj w aplikacji (Reels → ikona nutki "Audio"; na FB "Dodaj audio").
+Charakter: lekki, pogodny utwór instrumentalny (pianino / pizzicato / delikatny swing), średnie tempo –
+zimowy, ale już nie świąteczny (bez dzwonków i kolęd).
+Ustawienie fragmentu: wejście melodii na 0,0 s, akcenty na 3,0 s i 6,3 s (odhaczenia).
+Najważniejsze: na 8,8–10,6 s muzyka powinna przycichnąć albo mieć pauzę (żart ze skreśleniem),
+a na 10,6 s wrócić mocniej – to wejście croissanta.
+
+Najlepsza pora: poniedziałek 04.01, 11:30–12:30 (przerwa obiadowa; pierwszy pełny tydzień po Nowym Roku,
+postanowienia są jeszcze świeże). Rezerwowo: poniedziałek 17:00–18:00.
+Rolkę warto przypomnieć w Stories w poniedziałek 11.01 (drugi tydzień promocji – "jak tam postanowienia?").
+Pierwsze 30–60 minut po publikacji odpowiadaj na komentarze – to podbija zasięg.
+Okładka: w IG ustaw "okładkę z galerii" → plik ROLKA_POSTANOWIENIA_OKLADKA_1080x1920.jpg.
+
+UWAGA 1: składniki w opisach (mozzarella, pomidor, sałata; warstwy matchy, mleka i mango) są odczytane
+         ze zdjęć i nazw – sprawdź przed publikacją.
+UWAGA 2: rolka i opisy mówią "4–17 stycznia". W środę 6 stycznia jest święto Trzech Króli – jeśli kawiarnia
+         jest wtedy zamknięta albo otwarta krócej, dopisz to w opisie.
+UWAGA 3: zdjęcia croissanta są z 18.12 (te same co w poprzedniej promocji), wybrane ujęcia bez choinki.
+         Na dwóch zdjęciach matchy za oknem było widać szyldy innych sklepów – tło jest rozmyte.
+UWAGA 4: po kilku dniach od publikacji spisz statystyki rolki (wyświetlenia, średni czas oglądania,
+         ile osób zostało po 3 s, obejrzenia do końca, udostępnienia, zapisy, komentarze) – trafią
+         do dziennika filmów i pomogą przy następnych rolkach.
+
+
+=====================================================
+INSTAGRAM (Reels)
+=====================================================
+
+Postanowienia noworoczne? U nas trzymają się same ❄️
+
+✅ Jeść lżej – tortilla z mozzarellą 13,00 zł (zamiast 16,90 zł*)
+✅ Mniej kawy – matcha mango 18,00 zł (zamiast 24,00 zł*)
+❌ Zero słodyczy – no, prawie… croissant z mascarpone i owocami 14,00 zł (zamiast 16,00 zł*)
+
+Od 4 do 17 stycznia. Dwa z trzech to i tak dobry wynik 😉
+
+A jakie jest Twoje postanowienie? Napisz w komentarzu 👇
+
+📍 St Klemens • Cukiernia & Kawiarnia
+Park Handlowy BIG • Gorzów Wielkopolski
+Promocja obowiązuje od 4 do 17 stycznia 2027 r. lub do wyczerpania zapasów.
+*najniższa cena z ostatnich 30 dni przed obniżką
+.
+.
+.
+#stklemens #gorzowwielkopolski #gorzow #gorzowwlkp #parkhandlowybig #kawiarniagorzow #cukiernia #promocja #gorzowfood #postanowienianoworoczne #nowyrok #styczen #zima #tortilla #matcha #mango #croissant
+
+
+=====================================================
+FACEBOOK (Rolka)
+=====================================================
+
+❄️ Postanowienia noworoczne? Sprawdziliśmy, które da się utrzymać ✨
+
+Od 4 do 17 stycznia taniej:
+
+✅ JEŚĆ LŻEJ: TORTILLA Z MOZZARELLĄ – 13,00 zł (zamiast 16,90 zł*)
+Z mozzarellą, pomidorem i chrupiącą sałatą
+
+✅ MNIEJ KAWY: MATCHA MANGO – 18,00 zł (zamiast 24,00 zł*)
+Zielona matcha na mleku z mango – zamiast kolejnej kawy
+
+❌ ZERO SŁODYCZY: no, prawie… CROISSANT Z MASCARPONE I OWOCAMI – 14,00 zł (zamiast 16,00 zł*)
+Maślany croissant z kremem mascarpone i owocami
+
+Dwa z trzech to i tak dobry wynik 😉 A jakie jest Wasze postanowienie? Dajcie znać w komentarzu 👇
+
+📍 Cukiernia & Kawiarnia St Klemens
+Park Handlowy BIG • Gorzów Wielkopolski
+
+⏰ Promocja obowiązuje od 4 do 17 stycznia 2027 r. lub do wyczerpania zapasów.
+*najniższa cena z ostatnich 30 dni przed obniżką
+
+#StKlemens #GorzowWielkopolski #ParkHandlowyBIG #Cukiernia #Kawiarnia #Promocja #Gorzow #PostanowieniaNoworoczne #Tortilla #Matcha #Croissant
+
+
+=====================================================
+STORIES (udostępnienie rolki)
+=====================================================
+Naklejka z ankietą: "Twoje postanowienie na 2027?" → odpowiedzi: 🥗 jeść lżej / 🍵 mniej kawy / 🥐 zero słodyczy (no, prawie)
+Dopisek: "Nowe ceny do 17.01"
